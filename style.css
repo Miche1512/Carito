@@ -250,3 +250,33 @@ body::before {
         font-size: 23px;
     }
 }
+
+
+/* PERMITIR DESPLAZAMIENTO EN LOS MENSAJES */
+.modal-contenido {
+    max-height: 80vh;
+    overflow-y: auto;
+    box-sizing: border-box;
+}
+
+/* BARRA DE DESPLAZAMIENTO */
+.modal-contenido::-webkit-scrollbar {
+    width: 7px;
+}
+
+.modal-contenido::-webkit-scrollbar-track {
+    background: #F4E9D5;
+    border-radius: 10px;
+}
+
+.modal-contenido::-webkit-scrollbar-thumb {
+    background: #35694D;
+    border-radius: 10px;
+}
+
+/* EVITAR QUE EL TEXTO SE SALGA */
+#contenido-sorpresa {
+    overflow-wrap: break-word;
+    white-space: pre-wrap;
+    line-height: 1.7;
+}

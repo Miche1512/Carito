@@ -7,10 +7,7 @@
 
     <title>Mi Navidad Contigo ❤️</title>
 
-    <!-- ICONO DE LA PÁGINA -->
     <link rel="icon" type="image/png" href="images/icono.png">
-
-    <!-- ESTILOS -->
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -23,7 +20,6 @@
 
     <main>
 
-        <!-- BIENVENIDA -->
         <section class="bienvenida">
             <h2>¡Bienvenida, mi amor! ❤️</h2>
             <p>
@@ -34,7 +30,6 @@
             </p>
         </section>
 
-        <!-- DECORACIÓN NAVIDEÑA -->
         <div class="decoracion-navidad">
             <img src="images/snoopy-navidad.png"
                  alt="Snoopy y Woodstock celebrando la Navidad">
@@ -42,7 +37,6 @@
 
         <!-- CALENDARIO -->
         <section class="calendario">
-
             <div class="dia" data-day="1">1</div>
             <div class="dia" data-day="2">2</div>
             <div class="dia" data-day="3">3</div>
@@ -67,7 +61,6 @@
             <div class="dia" data-day="22">22</div>
             <div class="dia" data-day="23">23</div>
             <div class="dia" data-day="24">24</div>
-
         </section>
 
     </main>
@@ -75,10 +68,10 @@
     <!-- VENTANA DE DÍA BLOQUEADO -->
     <div id="mensaje-bloqueado" class="modal">
         <div class="modal-contenido">
-            <h2>🎄 ¡Ups, cariño! 🎄</h2>
+            <h2>🎄 ¡Ayyy amorcito! 🎄</h2>
             <div class="regalo">🎁</div>
-            <p>No seas impaciente cariño, vamos día por día, te amo ❤️</p>
-            <span>♡ Con mucho amor ♡</span>
+            <p>No seas impaciente cariño, vamos día por día ❤️</p>
+            <span>♡TE AMOOOO ♡</span>
             <button id="cerrar-mensaje">Cerrar</button>
         </div>
     </div>
@@ -86,10 +79,44 @@
     <!-- VENTANA DE SORPRESAS -->
     <div id="ventana-sorpresa" class="modal">
         <div class="modal-contenido">
+
             <h2 id="titulo-sorpresa">🎁 Una sorpresa para ti</h2>
+
             <div class="regalo">❤️</div>
+
             <p id="contenido-sorpresa"></p>
+
+            <!-- CANCIÓN DEL DÍA 2 -->
+            <button id="boton-cancion-dia2" style="display: none;">
+                ♫ Reproducir canción
+            </button>
+
+            <audio id="musica-dia2" preload="none">
+                <source src="audio/dia2.mp3" type="audio/mpeg">
+            </audio>
+
+            <!-- CANCIÓN DEL DÍA 5 -->
+            <button id="boton-cancion-dia5" style="display: none;">
+                ♫ Reproducir canción
+            </button>
+
+            <audio id="musica-dia5" preload="none">
+                <source src="audio/dia5.mp3" type="audio/mpeg">
+            </audio>
+
+            <!-- PLAYLIST DE SPOTIFY DEL DÍA 6 -->
+            <a
+                id="boton-playlist-dia6"
+                href="https://open.spotify.com/playlist/0J25J0nZ70k8UjPMgcTDgp?si=0969c26bde2c40c3&pt=ec40217deec8e183e709023c2c5efaaa"
+                target="_blank"
+                rel="noopener noreferrer"
+                style="display: none;"
+            >
+                ♫ Escuchar nuestra playlist ❤️
+            </a>
+
             <button id="cerrar-sorpresa">Cerrar</button>
+
         </div>
     </div>
 
@@ -104,7 +131,6 @@
         <source src="audio/navidad.mp3" type="audio/mpeg">
     </audio>
 
-    <!-- JAVASCRIPT -->
     <script src="script.js"></script>
 
 </body>
