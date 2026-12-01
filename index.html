@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Navidad Contigo ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🎄 Mi Navidad Contigo 🎄</h1>
+        <p>24 días, 24 pequeñas sorpresas para ti.</p>
+    </header>
+
+    <main>
+        <section class="bienvenida">
+            <h2>¡Bienvenida, mi amor! ❤️</h2>
+            <p>
+                He preparado algo especial para ti.
+                Cada día encontrarás una pequeña sorpresa
+                hecha con mucho amor. Espero que disfrutes
+                cada uno de estos 24 días. Te amo amorcito mio.
+            </p>
+        </section>
+
+        <!-- DECORACIÓN NAVIDEÑA -->
+        <div class="decoracion-navidad">
+            <img src="images/snoopy-navidad.png"
+                 alt="Snoopy y Woodstock celebrando la Navidad">
+        </div>
+
+        <!-- CALENDARIO -->
+        <section class="calendario">
+            <div class="dia" data-day="1">1</div>
+            <div class="dia" data-day="2">2</div>
+            <div class="dia" data-day="3">3</div>
+            <div class="dia" data-day="4">4</div>
+            <div class="dia" data-day="5">5</div>
+            <div class="dia" data-day="6">6</div>
+            <div class="dia" data-day="7">7</div>
+            <div class="dia" data-day="8">8</div>
+            <div class="dia" data-day="9">9</div>
+            <div class="dia" data-day="10">10</div>
+            <div class="dia" data-day="11">11</div>
+            <div class="dia" data-day="12">12</div>
+            <div class="dia" data-day="13">13</div>
+            <div class="dia" data-day="14">14</div>
+            <div class="dia" data-day="15">15</div>
+            <div class="dia" data-day="16">16</div>
+            <div class="dia" data-day="17">17</div>
+            <div class="dia" data-day="18">18</div>
+            <div class="dia" data-day="19">19</div>
+            <div class="dia" data-day="20">20</div>
+            <div class="dia" data-day="21">21</div>
+            <div class="dia" data-day="22">22</div>
+            <div class="dia" data-day="23">23</div>
+            <div class="dia" data-day="24">24</div>
+        </section>
+    </main>
+
+    <!-- VENTANA DE DÍA BLOQUEADO -->
+    <div id="mensaje-bloqueado" class="modal">
+        <div class="modal-contenido">
+            <h2>🎄 Ayyy mi amor 🎄</h2>
+            <div class="regalo">🎁</div>
+            <p>No seas impaciente cariño, vamos día por día, te amo ❤️</p>
+            <span>♡ Con mucho amor ♡</span>
+            <button id="cerrar-mensaje">Cerrar</button>
+        </div>
+    </div>
+
+    <!-- VENTANA DE SORPRESAS -->
+    <div id="ventana-sorpresa" class="modal">
+        <div class="modal-contenido">
+            <h2 id="titulo-sorpresa">🎁 Una sorpresa para ti</h2>
+            <div class="regalo">❤️</div>
+            <p id="contenido-sorpresa"></p>
+            <button id="cerrar-sorpresa">Cerrar</button>
+        </div>
+    </div>
+
+    <footer>
+        <button id="boton-musica">♫ Música</button>
+        <p>Hecho con amor ♡</p>
+    </footer>
+
+    <!-- MÚSICA DE FONDO -->
+    <audio id="musica-fondo" loop>
+        <source src="audio/navidad.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
