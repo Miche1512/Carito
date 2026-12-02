@@ -82,24 +82,32 @@
 
             <h2 id="titulo-sorpresa">🎁 Una sorpresa para ti</h2>
 
-            <div class="regalo">❤️</div>
+            <p id="indicacion-corazon">
+                Antes de seguir leyendo, toca el corazón ❤️
+            </p>
 
-            <p id="contenido-sorpresa"></p>
-
-            <!-- CANCIÓN DEL DÍA 2 -->
-            <button id="boton-cancion-dia2" style="display: none;">
-                ♫ Reproducir canción
+            <!-- CORAZÓN PARA REVELAR Y CONTROLAR LA MÚSICA -->
+            <button
+                id="boton-corazon-revelar"
+                class="boton-corazon"
+                type="button"
+                aria-label="Revelar sorpresa"
+                title="Toca el corazón"
+            >
+                ❤️
             </button>
 
+            <div class="regalo">🎁</div>
+
+            <!-- MENSAJE -->
+            <p id="contenido-sorpresa" class="contenido-oculto"></p>
+
+            <!-- CANCIÓN DEL DÍA 2 -->
             <audio id="musica-dia2" preload="none">
                 <source src="audio/dia2.mp3" type="audio/mpeg">
             </audio>
 
             <!-- CANCIÓN DEL DÍA 5 -->
-            <button id="boton-cancion-dia5" style="display: none;">
-                ♫ Reproducir canción
-            </button>
-
             <audio id="musica-dia5" preload="none">
                 <source src="audio/dia5.mp3" type="audio/mpeg">
             </audio>
@@ -122,8 +130,11 @@
 
     <!-- PIE DE PÁGINA -->
     <footer>
-        <button id="boton-musica">♫ Música</button>
         <p>Hecho con mucho amor para mi pequitas ♡</p>
+
+        <button id="boton-musica-fondo" type="button">
+            ♫ Música de fondo: reproducir
+        </button>
     </footer>
 
     <!-- MÚSICA DE FONDO -->

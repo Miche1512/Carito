@@ -6,29 +6,30 @@ const tituloSorpresa = document.getElementById("titulo-sorpresa");
 const contenidoSorpresa = document.getElementById("contenido-sorpresa");
 const cerrarSorpresa = document.getElementById("cerrar-sorpresa");
 
+const indicacionCorazon = document.getElementById("indicacion-corazon");
+const botonCorazonRevelar = document.getElementById("boton-corazon-revelar");
+
 const mensajeBloqueado = document.getElementById("mensaje-bloqueado");
 const cerrarMensaje = document.getElementById("cerrar-mensaje");
 
-const botonCancionDia2 = document.getElementById("boton-cancion-dia2");
 const musicaDia2 = document.getElementById("musica-dia2");
-
-const botonCancionDia5 = document.getElementById("boton-cancion-dia5");
 const musicaDia5 = document.getElementById("musica-dia5");
 
 const botonPlaylistDia6 = document.getElementById("boton-playlist-dia6");
 
 const musica = document.getElementById("musica-fondo");
-const botonMusica = document.getElementById("boton-musica");
+const botonMusicaFondo = document.getElementById("boton-musica-fondo");
 
-let reanudarMusicaFondo = false;
 let cancionActual = null;
-let botonActual = null;
+let mensajeRevelado = false;
+let diaActual = null;
+let reanudarMusicaFondo = false;
 
 // MENSAJES DE LAS SORPRESAS
 const sorpresas = {
-    1: "Holi cariño mio, ¡feliz inicio de mes corazon! prepare esto para ti para que cada dia que vayas abriendo cada mensaje sientas mi amor hacia a ti, esta carta va a ser un tipo SE QUE ESTAS DORMIDA PERO... quiero que sepas lo mucho k te amo y que en todo momento estas en mi mente amor mio, me encanta escucharte dormir, te escuchas tan linda ademas de que es una forma de sentirte cerca de mi, ademas de que cada llamada que hacemos por alguna razon me ayuda a dormir pq cuando no hacemos llamada no puedo dormir o c me dificulta dormir luego, necesito saber que estas conmigo atravez de la llamada, pero meno jsjs prepare todo esto para ti, pq quiero que te sientas amada cada dia por mi, ademas de que no todos los dias puedo estar contigo, busque una forma de poder hacer especial este mes y encontre esto, ademas de que la vdd c me dificulta un poco crear esta pagina creeme que ahorita k son las 12 de la noche ando peleandome para que esto salga a la perfeccion, pq quiero hacer de todos estos dias algo especial, ademas amor mio quiero k te des cuenta k nadie te va a amar como yo lo hago, yo voy a esforzarme cada dia para poder demostrarte todo mi amor, pq no quiero k llegues a aburrirte de mi y puede k se escuche un poco obsesivo? (no recuerdo la palabra correcta jajaj) quiero k te des cuenta k ndie mas podra amarte tanto como yo lo hago, en fin cada casilla se abrira de acuerdo al dia haci k no puedes abrir todas de un jalón jaja te va a tocar abrir cada casilla durante los 24 dias, espero te guste cada pequeña cosa que prepare para ti, te amo cariño mio, nos vemos en el dia 2 ",
+    1: "Holi cariño mio, ¡feliz inicio de mes corazón! prepare esto para ti para que cada dia que vayas abriendo cada mensaje sientas todo mi amor hacia a ti, esta carta va a ser un tipo SE QUE ESTAS DORMIDA PERO... pero quiero que sepas lo mucho k te amo y que en todo momento estas en mi mente amor mio, me encanta escucharte dormir, te escuchas tan linda para mi es una forma de sentirte cerca de mi, cada llamada que hacemos por las noches por alguna razon me ayuda a dormir, pq cuando no hacemos llamada no puedo dormir o se me dificulta dormirme luego, necesito saber que estas conmigo atravez de la llamada, pero meno jsjs prepare todo esto para ti, pq quiero que te sientas amada cada dia por mi, porque no todos los dias puedo estar contigo, haci que busque una forma de poder hacer especial este mes y encontre esto,empece a crear la pagina sabiendo k se me iba a dificultar un poco pero eso no va a ser obstaculo para poder hacer especial estos dias, creeme que ahorita k son las 12 de la noche ando peleandome para que esto salga a la perfeccion, quiero hacer de todos estos dias algo especial, amor mio quiero k te des cuenta k nadie te va a amar como yo lo hago, yo voy a esforzarme cada dia para poder demostrarte todo mi amor, pq no quiero k llegues a aburrirte de mi y puede k se escuche un poco obsesivo? (no recuerdo la palabra correcta jajaj) quiero k te des cuenta k ndie mas podra amarte tanto como yo lo hago, en fin cada casilla se abrira de acuerdo al dia haci k no puedes abrir todas de un jalón jaja te va a tocar abrir cada casilla durante los 24 dias, espero te guste cada pequeña cosa que prepare para ti, te amo cariño mio, nos vemos en el dia 2 ",
 
-    2: "Recuerdas la canción? es obvio k si jaja bno esta canción se me hizo algo especial para nosotras dos, se como empezo todo lo nuestro y de alguna u otra forma estuvo mal lo que hicimos, aun haci no me arrepiento pq todo eso me llevo a estar con el amor de mi vida osea tu, bno en ese momento eramos Secreto de Amor jsjs y... para ser sincera en esa epoca no me gustaba del todo estar escondiendonos pq yo queria k todos se enteraran de que estabamos juntas, para haci yo poder tenerte para mi sola y como ya sabes tambien en ese tiempo la vdd no me creia nd, si yo pudiera contarle todo lo k pasamos a mi yo de ese momento, un momento antes de k me hablaras, no me creeria absolutamente nd, pq para mi eras alguien inalcanzable, alguien que jamas se iba a fijar en alguien como yo, tambien en ese entonces solo podia verte de lejos y te veias de una manera tan seria y ruda, pero una vez conociendote y pasar mis dias a tu lado me di cuenta k de seria y ruda no tienes nd, puede k si un poco pero conmigo no, eres absolutamnete lo contrario, eres una niña tan adorable y tan tierna, me encanto descubrir esa parte de ti, buenoo regresando al tema jaja esta cancion cada que la escucho siempre terminas en mi mente, tambien se vienen esos recuerdos de cuando estabas aun en la uni y aqui en xico, cuando te admiraba a lo lejos deseando poder besarte delante de todos, cuando cruzabamos miradas y yo con una pequeña mirada me ponia nerviosa (aun me pones nerviosa) y pues nc esta canción me hace recordar muchas cosas pero todos esos pensamientos te pertenencen. Nos vemos en el siguiente dia cariño, Te amo amor mio ",
+    2: "Recuerdas la canción? es obvio k si jaja bno esta canción se me hizo algo especial para nosotras dos, se como empezo todo lo nuestro y de alguna u otra forma estuvo mal lo que hicimos, aun haci no me arrepiento pq todo eso me llevo a estar con el amor de mi vida osea tu, bno en ese momento eramos Secreto de Amor jsjs y... para ser sincera en esa epoca no me gustaba del todo estar escondiendonos pq yo queria k todos se enteraran de que estabamos juntas, para haci yo poder tenerte para mi sola y como ya sabes tambien en ese tiempo la vdd no me creia nd de lo k estaba pasando para mi era un sueño, mas bien sigue siendo un sueño, si yo pudiera contarle todo lo k pasamos a mi yo de ese momento, un momento antes de k me hablaras, no me creeria absolutamente nd, pq para mi eras alguien inalcanzable, alguien que jamas se iba a fijar en alguien como yo, tambien en ese entonces solo podia verte de lejos y te veias de una manera tan seria y ruda, pero una vez conociendote y pasar mis dias a tu lado me di cuenta k de seria y ruda no tienes nd, puede k si un poco pero conmigo no, eres absolutamnete lo contrario, eres una niña tan adorable y tan tierna, me encanto descubrir esa parte de ti, buenoo regresando al tema jaja esta cancion cada que la escucho siempre terminas en mi mente, tambien se vienen esos recuerdos de cuando estabas aun en la uni y aqui en xico, cuando te admiraba a lo lejos deseando poder besarte delante de todos, cuando cruzabamos miradas y yo con una pequeña mirada tuya me ponia nerviosa (aun me pones nerviosa) y pues nose esta canción me hace recordar muchas cosas pero todos esos pensamientos te pertenencen y me alegra tanto de que ya no seas mi Secreto de Amor. Nos vemos en el siguiente dia cariño, Te amo amor mio ",
 
     3: "Si me preguntaran cuál es mi lugar favorito, diria rapidamente que eres tu porque mi lugar favorito es estar contigo me encata abrazarte, tomar tu mano, mirarte, me encanta mirarte es k realmente eres tan hermosa y estoy completamente enamorada de ti, me gusta sentir que por unos momentos no necesito preocuparme por nada más. Ojalá pudiera guardar esos momentos en pequeños frascos y abrirlos cada vez que te extraño, pero por ahora me conformo con recordarlos y con saber que todavía nos esperan muchísimos más, quiero seguir encontrando mi lugar en tus brazos y se que muy pronto tu y yo compartiremos todos nuestros dias juntas. Te amo corazón. Nos vemos mñn.",
 
@@ -67,86 +68,307 @@ const sorpresas = {
 // VOLUMEN DE LA MÚSICA DE FONDO
 musica.volume = 0.25;
 
-// COMPROBAR SI EL DÍA YA ESTÁ DISPONIBLE
+// COMPROBAR SI ES EL DÍA CORRECTO
 function diaEstaDisponible(numeroDia) {
     const fechaActual = new Date();
 
-    const mesActual = fechaActual.getMonth();
-    const diaActual = fechaActual.getDate();
+    const esDiciembre = fechaActual.getMonth() === 11;
+    const esElDiaCorrecto = fechaActual.getDate() === numeroDia;
 
-    // El calendario solamente funciona durante diciembre
-    if (mesActual !== 11) {
-        return false;
-    }
-
-    // Los días anteriores y el día actual están disponibles
-    return numeroDia <= diaActual;
+    return esDiciembre && esElDiaCorrecto;
 }
 
-// DETENER CUALQUIER CANCIÓN ESPECIAL
+// ACTUALIZAR BOTÓN DE MÚSICA DE FONDO
+function actualizarBotonMusicaFondo() {
+    botonMusicaFondo.textContent = musica.paused
+        ? "♫ Música de fondo: reproducir"
+        : "♫ Música de fondo: pausar";
+}
+
+// CONTROL MANUAL DE LA MÚSICA DE FONDO
+botonMusicaFondo.addEventListener("click", () => {
+
+    if (musica.paused) {
+
+        musica.play()
+            .then(actualizarBotonMusicaFondo)
+            .catch(error => {
+                console.error("No se pudo reproducir la música de fondo:", error);
+            });
+
+    } else {
+
+        musica.pause();
+        actualizarBotonMusicaFondo();
+
+    }
+});
+
+// ACTUALIZAR LA APARIENCIA DEL CORAZÓN PRINCIPAL
+function actualizarCorazon() {
+
+    if (cancionActual && !cancionActual.paused) {
+
+        botonCorazonRevelar.classList.add("musica-activa");
+        botonCorazonRevelar.title = "Pausar canción";
+
+    } else {
+
+        botonCorazonRevelar.classList.remove("musica-activa");
+        botonCorazonRevelar.title = "Reproducir canción";
+
+    }
+}
+
+// DETENER LA CANCIÓN ESPECIAL
 function detenerCancionEspecial(reanudarFondo = true) {
+
     if (cancionActual) {
         cancionActual.pause();
         cancionActual.currentTime = 0;
     }
 
-    if (botonActual) {
-        botonActual.textContent = "♫ Reproducir canción";
-    }
-
     cancionActual = null;
-    botonActual = null;
+
+    actualizarCorazon();
 
     if (reanudarFondo && reanudarMusicaFondo) {
+
         musica.play()
-            .then(() => {
-                botonMusica.textContent = "♫ Pausar música";
-            })
+            .then(actualizarBotonMusicaFondo)
             .catch(error => {
-                console.error("No se pudo reanudar la música:", error);
+                console.error("No se pudo reanudar la música de fondo:", error);
             });
+
     }
 
     reanudarMusicaFondo = false;
 }
 
+// INICIAR LA CANCIÓN ESPECIAL DEL DÍA
+function iniciarCancionEspecial(cancion) {
+
+    // RECORDAR SI LA MÚSICA DE FONDO ESTABA SONANDO
+    reanudarMusicaFondo = !musica.paused;
+
+    // PAUSAR LA MÚSICA DE FONDO
+    musica.pause();
+    actualizarBotonMusicaFondo();
+
+    cancionActual = cancion;
+
+    cancion.play()
+        .then(() => {
+            actualizarCorazon();
+        })
+        .catch(error => {
+
+            console.error("No se pudo reproducir la canción especial:", error);
+
+            cancionActual = null;
+            actualizarCorazon();
+
+            if (reanudarMusicaFondo) {
+
+                musica.play()
+                    .then(actualizarBotonMusicaFondo)
+                    .catch(() => {});
+
+            }
+
+            reanudarMusicaFondo = false;
+
+        });
+}
+
+// CONTROLAR EL CORAZÓN PRINCIPAL
+function controlarCorazon() {
+
+    // PRIMER TOQUE: REVELAR EL MENSAJE
+    if (!mensajeRevelado) {
+
+        mensajeRevelado = true;
+
+        indicacionCorazon.style.display = "none";
+        contenidoSorpresa.classList.remove("contenido-oculto");
+
+        // DÍA 2: INICIAR SU CANCIÓN ESPECIAL
+        if (diaActual === 2) {
+            iniciarCancionEspecial(musicaDia2);
+            return;
+        }
+
+        // DÍA 5: INICIAR SU CANCIÓN ESPECIAL
+        if (diaActual === 5) {
+            iniciarCancionEspecial(musicaDia5);
+            return;
+        }
+
+        // DÍA 6: MOSTRAR LA PLAYLIST
+        if (diaActual === 6) {
+            botonPlaylistDia6.style.display = "inline-block";
+        }
+
+        // LOS DEMÁS DÍAS UTILIZAN LA MÚSICA DE FONDO
+        if (musica.paused) {
+
+            musica.play()
+                .then(actualizarBotonMusicaFondo)
+                .catch(error => {
+                    console.error("No se pudo reproducir la música de fondo:", error);
+                });
+
+        }
+
+        return;
+    }
+
+    // CONTROL DE LAS CANCIONES ESPECIALES DE LOS DÍAS 2 Y 5
+    if (diaActual === 2 || diaActual === 5) {
+
+        const cancionEspecial = diaActual === 2
+            ? musicaDia2
+            : musicaDia5;
+
+        // SI LA CANCIÓN ESTÁ SONANDO, PAUSARLA
+        if (!cancionEspecial.paused) {
+
+            cancionEspecial.pause();
+            actualizarCorazon();
+
+            // REANUDAR LA MÚSICA DE FONDO SI ESTABA SONANDO ANTES
+            if (reanudarMusicaFondo) {
+
+                musica.play()
+                    .then(actualizarBotonMusicaFondo)
+                    .catch(() => {});
+
+            }
+
+            reanudarMusicaFondo = false;
+            return;
+        }
+
+        // SI LA CANCIÓN ESTÁ PAUSADA, REPRODUCIRLA OTRA VEZ
+        reanudarMusicaFondo = !musica.paused;
+
+        musica.pause();
+        actualizarBotonMusicaFondo();
+
+        cancionEspecial.play()
+            .then(actualizarCorazon)
+            .catch(error => {
+                console.error("No se pudo reanudar la canción:", error);
+            });
+
+        return;
+    }
+
+    // EN LOS DEMÁS DÍAS, EL CORAZÓN CONTROLA LA MÚSICA DE FONDO
+    if (musica.paused) {
+
+        musica.play()
+            .then(actualizarBotonMusicaFondo)
+            .catch(error => {
+                console.error("No se pudo reproducir la música:", error);
+            });
+
+    } else {
+
+        musica.pause();
+        actualizarBotonMusicaFondo();
+
+    }
+}
+
+botonCorazonRevelar.addEventListener("click", controlarCorazon);
+
 // ABRIR LAS SORPRESAS
 dias.forEach((dia) => {
+
     dia.addEventListener("click", () => {
 
         const numeroDia = Number(dia.dataset.day);
 
-        // REVISAR SI EL DÍA YA SE PUEDE ABRIR
+        // COMPROBAR SI ES EL DÍA CORRECTO
         if (!diaEstaDisponible(numeroDia)) {
+
             mensajeBloqueado.style.display = "flex";
             return;
+
         }
 
+        // DETENER LA CANCIÓN DE LA CASILLA ANTERIOR
         detenerCancionEspecial(true);
+
+        diaActual = numeroDia;
+        mensajeRevelado = false;
 
         tituloSorpresa.textContent = `🎁 Día ${numeroDia} 🎁`;
         contenidoSorpresa.textContent = sorpresas[numeroDia] ?? "";
 
-        // OCULTAR TODOS LOS BOTONES ESPECIALES
-        botonCancionDia2.style.display = "none";
-        botonCancionDia5.style.display = "none";
+        // OCULTAR EL MENSAJE HASTA TOCAR EL CORAZÓN
+        contenidoSorpresa.classList.add("contenido-oculto");
+
+        indicacionCorazon.style.display = "block";
+        botonCorazonRevelar.style.display = "inline-block";
+
+        botonCorazonRevelar.classList.remove("musica-activa");
+
+        // OCULTAR LA PLAYLIST HASTA REVELAR EL MENSAJE
         botonPlaylistDia6.style.display = "none";
 
-        // MOSTRAR EL BOTÓN CORRESPONDIENTE
-        if (numeroDia === 2) {
-            botonCancionDia2.style.display = "inline-block";
-        }
+        actualizarBotonMusicaFondo();
 
-        if (numeroDia === 5) {
-            botonCancionDia5.style.display = "inline-block";
-        }
-
-        if (numeroDia === 6) {
-            botonPlaylistDia6.style.display = "inline-block";
-        }
-
+        // ABRIR LA VENTANA
         ventanaSorpresa.style.display = "flex";
+
     });
+
+});
+
+// CUANDO TERMINA LA CANCIÓN DEL DÍA 2
+musicaDia2.addEventListener("ended", () => {
+
+    if (cancionActual === musicaDia2) {
+
+        cancionActual = null;
+        actualizarCorazon();
+
+        if (reanudarMusicaFondo) {
+
+            musica.play()
+                .then(actualizarBotonMusicaFondo)
+                .catch(() => {});
+
+        }
+
+        reanudarMusicaFondo = false;
+
+    }
+
+});
+
+// CUANDO TERMINA LA CANCIÓN DEL DÍA 5
+musicaDia5.addEventListener("ended", () => {
+
+    if (cancionActual === musicaDia5) {
+
+        cancionActual = null;
+        actualizarCorazon();
+
+        if (reanudarMusicaFondo) {
+
+            musica.play()
+                .then(actualizarBotonMusicaFondo)
+                .catch(() => {});
+
+        }
+
+        reanudarMusicaFondo = false;
+
+    }
+
 });
 
 // CERRAR MENSAJE DE DÍA BLOQUEADO
@@ -156,104 +378,28 @@ cerrarMensaje.addEventListener("click", () => {
 
 // CERRAR MENSAJE BLOQUEADO AL HACER CLIC FUERA
 mensajeBloqueado.addEventListener("click", (evento) => {
+
     if (evento.target === mensajeBloqueado) {
         mensajeBloqueado.style.display = "none";
     }
+
 });
 
-// FUNCIÓN PARA REPRODUCIR CANCIONES
-function reproducirCancion(cancion, boton) {
-
-    if (cancionActual === cancion && !cancion.paused) {
-        detenerCancionEspecial(true);
-        return;
-    }
-
-    if (cancionActual) {
-        detenerCancionEspecial(false);
-    }
-
-    // RECORDAR SI LA MÚSICA DE FONDO ESTABA SONANDO
-    reanudarMusicaFondo = !musica.paused;
-
-    // PAUSAR MÚSICA DE FONDO
-    musica.pause();
-    botonMusica.textContent = "♫ Música";
-
-    cancionActual = cancion;
-    botonActual = boton;
-
-    cancion.play()
-        .then(() => {
-            boton.textContent = "♫ Pausar canción";
-        })
-        .catch(error => {
-            console.error("No se pudo reproducir la canción:", error);
-            cancionActual = null;
-            botonActual = null;
-            reanudarMusicaFondo = false;
-            boton.textContent = "♫ Reproducir canción";
-        });
-}
-
-// BOTÓN DE LA CANCIÓN DEL DÍA 2
-botonCancionDia2.addEventListener("click", () => {
-    reproducirCancion(musicaDia2, botonCancionDia2);
-});
-
-// BOTÓN DE LA CANCIÓN DEL DÍA 5
-botonCancionDia5.addEventListener("click", () => {
-    reproducirCancion(musicaDia5, botonCancionDia5);
-});
-
-// CUANDO TERMINA LA CANCIÓN DEL DÍA 2
-musicaDia2.addEventListener("ended", () => {
-    if (cancionActual === musicaDia2) {
-        detenerCancionEspecial(true);
-    }
-});
-
-// CUANDO TERMINA LA CANCIÓN DEL DÍA 5
-musicaDia5.addEventListener("ended", () => {
-    if (cancionActual === musicaDia5) {
-        detenerCancionEspecial(true);
-    }
-});
-
-// CERRAR LA VENTANA DE SORPRESAS
+// CERRAR VENTANA DE SORPRESAS
 function cerrarVentanaSorpresa() {
+
     detenerCancionEspecial(true);
     ventanaSorpresa.style.display = "none";
+
 }
 
 cerrarSorpresa.addEventListener("click", cerrarVentanaSorpresa);
 
 // CERRAR AL HACER CLIC FUERA DE LA VENTANA
 ventanaSorpresa.addEventListener("click", (evento) => {
+
     if (evento.target === ventanaSorpresa) {
         cerrarVentanaSorpresa();
     }
-});
 
-// MÚSICA DE FONDO
-botonMusica.addEventListener("click", () => {
-
-    // EVITAR REPRODUCIR LA MÚSICA DE FONDO
-    // MIENTRAS SUENA UNA CANCIÓN ESPECIAL
-    if (cancionActual && !cancionActual.paused) {
-        return;
-    }
-
-    if (musica.paused) {
-        musica.play()
-            .then(() => {
-                botonMusica.textContent = "♫ Pausar música";
-            })
-            .catch(error => {
-                console.error("No se pudo reproducir la música:", error);
-            });
-    } else {
-        musica.pause();
-        botonMusica.textContent = "♫ Música";
-    }
 });
