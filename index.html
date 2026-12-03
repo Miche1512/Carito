@@ -86,7 +86,7 @@
                 Toca el corazón para poder leer ❤️
             </p>
 
-            <!-- CORAZÓN PARA REVELAR Y CONTROLAR LA MÚSICA -->
+            <!-- CORAZÓN PARA REVELAR EL MENSAJE -->
             <button
                 id="boton-corazon-revelar"
                 class="boton-corazon"
@@ -99,15 +99,37 @@
 
             <div class="regalo">🎁</div>
 
-            <!-- MENSAJE -->
+            <!-- MENSAJE OCULTO HASTA TOCAR EL CORAZÓN -->
             <p id="contenido-sorpresa" class="contenido-oculto"></p>
 
             <!-- CANCIÓN DEL DÍA 2 -->
+            <button
+                id="boton-cancion-dia2"
+                class="boton-corazon boton-corazon-cancion"
+                type="button"
+                aria-label="Reproducir canción del día 2"
+                title="Reproducir canción"
+                style="display: none;"
+            >
+                ❤️
+            </button>
+
             <audio id="musica-dia2" preload="none">
                 <source src="audio/dia2.mp3" type="audio/mpeg">
             </audio>
 
             <!-- CANCIÓN DEL DÍA 5 -->
+            <button
+                id="boton-cancion-dia5"
+                class="boton-corazon boton-corazon-cancion"
+                type="button"
+                aria-label="Reproducir canción del día 5"
+                title="Reproducir canción"
+                style="display: none;"
+            >
+                ❤️
+            </button>
+
             <audio id="musica-dia5" preload="none">
                 <source src="audio/dia5.mp3" type="audio/mpeg">
             </audio>
@@ -132,6 +154,7 @@
     <footer>
         <p>Hecho con mucho amor para mi pequitas ♡</p>
 
+        <!-- CONTROL DE MÚSICA DE FONDO -->
         <button id="boton-musica-fondo" type="button">
             ♫ Música de fondo: reproducir
         </button>

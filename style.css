@@ -135,7 +135,7 @@ footer {
     margin: 10px 0 15px;
 }
 
-/* CORAZÓN PRINCIPAL */
+/* BOTÓN DE CORAZÓN */
 .boton-corazon {
     background: none;
     border: none;
@@ -155,12 +155,18 @@ footer {
     transform: scale(0.95);
 }
 
+/* CORAZONES DE LAS CANCIONES */
+.boton-corazon-cancion {
+    font-size: 45px;
+    margin: 5px 8px 20px;
+}
+
 /* CORAZÓN CUANDO LA CANCIÓN ESTÁ SONANDO */
-.boton-corazon.musica-activa {
+.boton-corazon-cancion.musica-activa {
     animation: latido 1s infinite;
 }
 
-/* ANIMACIÓN DE LATIDO */
+/* ANIMACIÓN DEL CORAZÓN */
 @keyframes latido {
     0%, 100% {
         transform: scale(1);
@@ -276,7 +282,6 @@ body::before {
     margin-bottom: 20px;
 }
 
-/* BOTONES PARA CERRAR */
 #cerrar-mensaje,
 #cerrar-sorpresa {
     background-color: #C94040;
@@ -317,7 +322,6 @@ body::before {
     line-height: 1.7;
 }
 
-/* ANIMACIÓN DE APARICIÓN */
 @keyframes aparecer {
     from {
         opacity: 0;
@@ -332,7 +336,6 @@ body::before {
 
 /* DISEÑO PARA CELULARES */
 @media (max-width: 600px) {
-
     header h1 {
         font-size: 25px;
     }
@@ -358,5 +361,9 @@ body::before {
 
     .boton-corazon {
         font-size: 60px;
+    }
+
+    .boton-corazon-cancion {
+        font-size: 42px;
     }
 }

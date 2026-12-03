@@ -39,19 +39,21 @@ const sorpresas = {
 
     6: "Esta vez tengo una sorpresa para ti, hice esta pequeña playlist con canciones k me recuerdan a ti, podemos hacer nuestra playlist mientras pasen los dias y tomar una de esas canciones como nuestra. Espero te guste, Te amoooooo. Nos vemos mñn",
 
-    7: "",
+    7: "Hay tantas cosas que quiero vivir contigo que a veces no sé por dónde comenzar. Quiero conocer lugares a tu lado, tomar fotografías de nuestros días, probar comidas nuevas, reírnos por cosas tontas, acompañarte en tus logros y estar contigo cuando las cosas no salgan como esperábamos. Quiero que tengamos historias que dentro de muchos años podamos recordar y decir: ¿te acuerdas de cuando hicimos aquello? No espero que todos nuestros días sean perfectos, pero sí deseo que podamos seguir eligiéndonos, aprendiendo y construyendo algo bonito. Tengo muchos sueños, y qué bonito es que en tantos de ellos aparezcas tú.",
 
     8: "Hoy quiero contarte algo, sabias que eres la primera en llamarme Cariño? bno ese apodo le tome mucho cariño jsjs nc pero para mi se escucha tan bonito y me encanta, me encanta saber que eres tu quien me llama haci y realmente quisiera que solamente seas tu quien me llame haci, el futuro no esta del todo planeado, pero ay algo de lo k estoy segura quiero que tu permanezcas en mi futuro y en mi presente, contigo eh aprendido muchas cosas me has enseñado tanto y realmente estoy agradecida de que estes en mi vida, Contigo realmente quiero k funcione y quiero formar una familia, pero por ahora si somos una familia, una familia pequeña en la que consiste en nosotras dos y la niña, aun haci yo soy inmensamente feliz. Te amo cariño",
 
-    9: "",
+    9: "Dibujito que hice para ti, Te amoooooo",
 
     10: "Hoy quiero recordarte que no solamente te amo, también te admiro, admiro tu esfuerzo, tus ganas de salir adelante, la manera en que persigues tus objetivos y esa parte de ti que quizá no siempre muestras, pero que sé que existe y que lucha incluso cuando las cosas no son sencillas, no necesitas ser perfecta, ni tener todo resuelto, ni demostrarme constantemente que puedes con todo, para mí eres valiosa incluso en tus días difíciles, incluso cuando estás cansada, incluso cuando no sabes qué hacer, cuando sientes que tu dia a sido estresante o k te sientas decaida, quiero k recuerdes k yo aqui siempre estare apoyandote y k hay una personita que siempre te tiene en mente y siempre va a estar preocupada por ti, quiero tambien que tengas en cuenta que estoy inmensamente orgullosa de ti y que me encanta la mujer que eres y la que estás construyendo. Te amo amorcito",
 
-    11: "",
-    12: "",
+    11: "otro dibujitopara mi bonita, quise hacer k fueramos nosotras, espero te guste. Te amoooo",
+    12: "Vales k puedes canjear jsjs",
     13: "Me encanta ser tu persona.",
     14: "Cada día encuentro una razón más para amarte.",
-    15: "",
+
+    15: "HOLI MI VIDA HERMOSA estamos haciendo UN AÑO ahhh no sabes lo feliz k soy. Un año de ser novias, un año de poder llamarte mi amor y de tener la dicha de compartir contigo tantas cosas que la vdd jamás pensé que llegaría a significar tanto para mí. No sé exactamente cómo comenzar esta carta, porque siento que un año puede parecer poco cuando lo comparas con toda una vida, pero para mí ha sido suficiente para descubrir lo mucho que puedo amar a una persona, lo mucho que puede significar su presencia y lo bonito que es encontrar a alguien con quien deseas compartir tus días. A veces recuerdo cómo comenzó todo, como solo nos podiamos ver de lejos, como nuestras vidas fueron tomando caminos que de alguna manera terminaron acercándonos. Y aunque nuestra historia no comenzo de una manera más sencilla, hoy no quiero quedarme unicamente en como llegamos aqui, sino en todo lo que hemos decidido construir desde que somos nosotras y aoesar de que también hemos tenido momentos difíciles, días en los que la distancia pesa, momentos en los que hemos tenido que aprender a entendernos, a hablar, a escucharnos y a encontrar la manera de resolver las cosas juntas, también hemos tenido tantos momentos bonitos que quisiera poder guardarlos todos en un lugar donde nunca se pierdan. Gracias amor mio por permitirme amarte, gracias por cada abrazo, cada beso, cada risa, cada detalle y cada momento en el que me has permitido formar parte de tu vida, gracias por confiar en mi, por compartir tus dias conmigo y por hacerme sentir que este amor tambien puede convertirse en un hogar, gracias por todo amor mio. Quiero seguir siendo tu novia y en un futuro ser tu esposa, tambien quiero formar una familia, deseotanto eso contigo, nose como expresarme correctamente y como demostrarte lo mucho que te amo, pero espero que con todas mis palabras te des cuenta de todo el amor que siento por ti. Haci mismo quiero que sepas que estoy muy orgullosa de ti, estoy tan orgullosa de la mujer que eres. me creerias si te dijera que en este momento en el que estoy escribiendo esto estoy llorando? pues haci es estuve llorando, pq me haces tan feliz, Carol, Carolina realmente me haces muy feliz, nose como poder explicarte lo mucho k me haces feliz y te amo con toda mi alma, quisiera k hubiera otra forma de demostrarte mi amor k con un simple 'Te amo'. Quiero que contigo funcione, quiero formar mi futuro a tu lado, pq tu ya eres mi familia. Te amo muchas gracias por este increible año a tu lado ",
+
     16: "Eres mi regalo favorito.",
     17: "Quiero vivir muchísimas Navidades contigo.",
 
@@ -62,20 +64,31 @@ const sorpresas = {
     21: "Gracias por cada abrazo, beso y sonrisa.",
     22: "",
     23: "Qué bonito es coincidir contigo en esta vida.",
-    24: ""
+
+    24: "Y llegamos al último día de este pequeño calendario. Si estás leyendo esto significa k hemos llegado a Navidad y aunque me encantaría estar contigo, abrazarte, darte un beso y pasar este día a tu lado, esta vez nos toca vivirlo a la distancia. No quiero k esta carta sea solamente para decirte cuanto me duele no poder estar contigo, porque aunque si te extraño y desearia tenerte cerquita, tambien quiero k hoy recuerdes algo mucho más importante, no estas sola en este dia, pq mi amor por ti tambien este contigo me gustaria que pudieras imaginar k mientras lees esto estoy abrazándote por detrás, acomodando mi cabeza cerquita de ti y diciéndote lo mucho k te amo, que por un ratito olvides que hay kilómetros entre nosotras y sientas k estoy ahi acompañándote, sonriendo contigo y disfrutando de verte feliz. Esta Navidad es especial para mí porque es una de las tantas que quiero compartir contigo en el futuro. Quiero que algún día podamos pasar estas fechas juntas sin tener k despedirnos, sin contar los días para volver a vernos, sin que un abrazo tenga que esperar. Quiero k podamos decorar nuestro espacio, elegir qué vamos a cenar, hacer tonterías, tomarnos fotografías y crear nuestras propias tradiciones. Pero mientras ese momento llega, quiero que sepas que agradezco profundamente tenerte en mi vida. Que incluso a la distancia, eres una de las personas más importantes para mí. Que no necesito estar a tu lado físicamente para sentir todo lo k significas, aunque sí necesite tus abrazos en este momento y de vez en cuando porque, siendo sincera no hay nada k me guste más k tenerte entre mis brazos. Gracias por este año, por nuestro primer aniversario, por cada momento compartido y por todos los k todavía nos esperan. Espero k hoy tengas un día bonito, k sonrías mucho, que te sientas querida, k recibas abrazos y que nunca olvides que hay alguien que te ama profundamente y k tiene muchísimas ganas de compartir una vida contigo. Si pudiera pedir un regalo esta Navidad, pediría estar contigo. Pero si no puedo tenerlo hoy, entonces pediría que el tiempo nos permita cumplir todos esos sueños que hemos hablado, que podamos seguir creciendo juntas y k nunca nos falten motivos para elegirnos. Feliz Navidad, amorcito. Te mando el abrazo más grande que tengo, muchos besitos como puedas imaginar y todo mi amor, que hoy como todos los días, es tuyo. Te amo mi niña bonita. Feliz Navidad, y ojalá que la próxima podamos abrazarnos mientras nos decimos esto en persona."
 };
 
 // VOLUMEN DE LA MÚSICA DE FONDO
 musica.volume = 0.25;
 
-// COMPROBAR SI ES EL DÍA CORRECTO
+// DISPONIBILIDAD DE LAS CASILLAS SEGÚN LA FECHA ACTUAL
 function diaEstaDisponible(numeroDia) {
     const fechaActual = new Date();
+    const mesActual = fechaActual.getMonth(); // Enero = 0, diciembre = 11
+    const diaDelMes = fechaActual.getDate();
 
-    const esDiciembre = fechaActual.getMonth() === 11;
-    const esElDiaCorrecto = fechaActual.getDate() === numeroDia;
+    // Antes de diciembre, todas las casillas permanecen bloqueadas.
+    if (mesActual < 11) {
+        return false;
+    }
 
-    return esDiciembre && esElDiaCorrecto;
+    // Después de diciembre, todas las casillas están disponibles.
+    if (mesActual > 11) {
+        return true;
+    }
+
+    // Durante diciembre, solo se abren los días que ya llegaron.
+    return numeroDia <= diaDelMes;
 }
 
 // ACTUALIZAR BOTÓN DE MÚSICA DE FONDO
@@ -290,7 +303,7 @@ dias.forEach((dia) => {
 
         const numeroDia = Number(dia.dataset.day);
 
-        // COMPROBAR SI ES EL DÍA CORRECTO
+        // COMPROBAR SI EL DÍA ESTÁ DISPONIBLE
         if (!diaEstaDisponible(numeroDia)) {
 
             mensajeBloqueado.style.display = "flex";
