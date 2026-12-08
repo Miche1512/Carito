@@ -135,7 +135,7 @@ footer {
     margin: 10px 0 15px;
 }
 
-/* BOTÓN DE CORAZÓN */
+/* CORAZÓN PRINCIPAL */
 .boton-corazon {
     background: none;
     border: none;
@@ -155,18 +155,12 @@ footer {
     transform: scale(0.95);
 }
 
-/* CORAZONES DE LAS CANCIONES */
-.boton-corazon-cancion {
-    font-size: 45px;
-    margin: 5px 8px 20px;
-}
-
 /* CORAZÓN CUANDO LA CANCIÓN ESTÁ SONANDO */
-.boton-corazon-cancion.musica-activa {
+.boton-corazon.musica-activa {
     animation: latido 1s infinite;
 }
 
-/* ANIMACIÓN DEL CORAZÓN */
+/* ANIMACIÓN DE LATIDO */
 @keyframes latido {
     0%, 100% {
         transform: scale(1);
@@ -199,6 +193,48 @@ footer {
 }
 
 #boton-playlist-dia6:hover {
+    background-color: #C94040;
+    transform: scale(1.05);
+}
+
+/* IMAGEN DEL CUPÓN DEL DÍA 9 */
+#imagen-cupon-dia9 {
+    display: none;
+    width: 100%;
+    max-width: 320px;
+    height: auto;
+    margin: 15px auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px #00000025;
+}
+
+/* TEXTO DEBAJO DEL CUPÓN */
+#texto-cupon-dia9 {
+    display: none;
+    color: #493B32;
+    font-size: 17px;
+    line-height: 1.7;
+    white-space: pre-wrap;
+    overflow-wrap: break-word;
+    margin: 15px 0 20px;
+}
+
+/* BOTÓN PARA DESCARGAR EL CUPÓN */
+#boton-descargar-cupon {
+    display: none;
+    background-color: #35694D;
+    color: white;
+    border-radius: 25px;
+    padding: 12px 20px;
+    margin: 5px 5px 20px;
+    font-family: Georgia, serif;
+    font-size: 15px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#boton-descargar-cupon:hover {
     background-color: #C94040;
     transform: scale(1.05);
 }
@@ -251,8 +287,6 @@ body::before {
     width: 100%;
     box-shadow: 0 8px 20px #00000040;
     animation: aparecer 0.3s ease;
-
-    /* PERMITIR DESPLAZAMIENTO EN LOS MENSAJES */
     max-height: 80vh;
     overflow-y: auto;
     box-sizing: border-box;
@@ -282,6 +316,7 @@ body::before {
     margin-bottom: 20px;
 }
 
+/* BOTONES PARA CERRAR */
 #cerrar-mensaje,
 #cerrar-sorpresa {
     background-color: #C94040;
@@ -322,6 +357,7 @@ body::before {
     line-height: 1.7;
 }
 
+/* ANIMACIÓN DE APARICIÓN */
 @keyframes aparecer {
     from {
         opacity: 0;
@@ -336,6 +372,7 @@ body::before {
 
 /* DISEÑO PARA CELULARES */
 @media (max-width: 600px) {
+
     header h1 {
         font-size: 25px;
     }
@@ -363,7 +400,7 @@ body::before {
         font-size: 60px;
     }
 
-    .boton-corazon-cancion {
-        font-size: 42px;
+    #imagen-cupon-dia9 {
+        max-width: 100%;
     }
 }

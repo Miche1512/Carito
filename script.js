@@ -17,6 +17,10 @@ const musicaDia5 = document.getElementById("musica-dia5");
 
 const botonPlaylistDia6 = document.getElementById("boton-playlist-dia6");
 
+const imagenCuponDia9 = document.getElementById("imagen-cupon-dia9");
+const textoCuponDia9 = document.getElementById("texto-cupon-dia9");
+const botonDescargarCupon = document.getElementById("boton-descargar-cupon");
+
 const musica = document.getElementById("musica-fondo");
 const botonMusicaFondo = document.getElementById("boton-musica-fondo");
 
@@ -43,7 +47,7 @@ const sorpresas = {
 
     8: "Hoy quiero contarte algo, sabias que eres la primera en llamarme Cariño? bno ese apodo le tome mucho cariño jsjs nc pero para mi se escucha tan bonito y me encanta, me encanta saber que eres tu quien me llama haci y realmente quisiera que solamente seas tu quien me llame haci, el futuro no esta del todo planeado, pero ay algo de lo k estoy segura quiero que tu permanezcas en mi futuro y en mi presente, contigo eh aprendido muchas cosas me has enseñado tanto y realmente estoy agradecida de que estes en mi vida, Contigo realmente quiero k funcione y quiero formar una familia, pero por ahora si somos una familia, una familia pequeña en la que consiste en nosotras dos y la niña, aun haci yo soy inmensamente feliz. Te amo cariño",
 
-    9: "Dibujito que hice para ti, Te amoooooo",
+    9: "",
 
     10: "Hoy quiero recordarte que no solamente te amo, también te admiro, admiro tu esfuerzo, tus ganas de salir adelante, la manera en que persigues tus objetivos y esa parte de ti que quizá no siempre muestras, pero que sé que existe y que lucha incluso cuando las cosas no son sencillas, no necesitas ser perfecta, ni tener todo resuelto, ni demostrarme constantemente que puedes con todo, para mí eres valiosa incluso en tus días difíciles, incluso cuando estás cansada, incluso cuando no sabes qué hacer, cuando sientes que tu dia a sido estresante o k te sientas decaida, quiero k recuerdes k yo aqui siempre estare apoyandote y k hay una personita que siempre te tiene en mente y siempre va a estar preocupada por ti, quiero tambien que tengas en cuenta que estoy inmensamente orgullosa de ti y que me encanta la mujer que eres y la que estás construyendo. Te amo amorcito",
 
@@ -71,24 +75,23 @@ const sorpresas = {
 // VOLUMEN DE LA MÚSICA DE FONDO
 musica.volume = 0.25;
 
-// DISPONIBILIDAD DE LAS CASILLAS SEGÚN LA FECHA ACTUAL
+// COMPROBAR SI LA CASILLA YA SE PUEDE ABRIR
 function diaEstaDisponible(numeroDia) {
-    const fechaActual = new Date();
-    const mesActual = fechaActual.getMonth(); // Enero = 0, diciembre = 11
-    const diaDelMes = fechaActual.getDate();
+    const partesFecha = new Intl.DateTimeFormat("en-CA", {
+        timeZone: "America/Mexico_City",
+        year: "numeric",
+        month: "2-digit",
+        day: "2-digit"
+    }).formatToParts(new Date());
 
-    // Antes de diciembre, todas las casillas permanecen bloqueadas.
-    if (mesActual < 11) {
-        return false;
-    }
+    const anio = Number(partesFecha.find(parte => parte.type === "year").value);
+    const mes = Number(partesFecha.find(parte => parte.type === "month").value);
+    const diaDelMes = Number(partesFecha.find(parte => parte.type === "day").value);
 
-    // Después de diciembre, todas las casillas están disponibles.
-    if (mesActual > 11) {
-        return true;
-    }
+    const fechaActual = new Date(anio, mes - 1, diaDelMes);
+    const fechaCasilla = new Date(anio, 11, numeroDia);
 
-    // Durante diciembre, solo se abren los días que ya llegaron.
-    return numeroDia <= diaDelMes;
+    return fechaActual >= fechaCasilla;
 }
 
 // ACTUALIZAR BOTÓN DE MÚSICA DE FONDO
@@ -102,18 +105,14 @@ function actualizarBotonMusicaFondo() {
 botonMusicaFondo.addEventListener("click", () => {
 
     if (musica.paused) {
-
         musica.play()
             .then(actualizarBotonMusicaFondo)
             .catch(error => {
                 console.error("No se pudo reproducir la música de fondo:", error);
             });
-
     } else {
-
         musica.pause();
         actualizarBotonMusicaFondo();
-
     }
 });
 
@@ -121,15 +120,11 @@ botonMusicaFondo.addEventListener("click", () => {
 function actualizarCorazon() {
 
     if (cancionActual && !cancionActual.paused) {
-
         botonCorazonRevelar.classList.add("musica-activa");
         botonCorazonRevelar.title = "Pausar canción";
-
     } else {
-
         botonCorazonRevelar.classList.remove("musica-activa");
         botonCorazonRevelar.title = "Reproducir canción";
-
     }
 }
 
@@ -142,17 +137,14 @@ function detenerCancionEspecial(reanudarFondo = true) {
     }
 
     cancionActual = null;
-
     actualizarCorazon();
 
     if (reanudarFondo && reanudarMusicaFondo) {
-
         musica.play()
             .then(actualizarBotonMusicaFondo)
             .catch(error => {
                 console.error("No se pudo reanudar la música de fondo:", error);
             });
-
     }
 
     reanudarMusicaFondo = false;
@@ -161,19 +153,15 @@ function detenerCancionEspecial(reanudarFondo = true) {
 // INICIAR LA CANCIÓN ESPECIAL DEL DÍA
 function iniciarCancionEspecial(cancion) {
 
-    // RECORDAR SI LA MÚSICA DE FONDO ESTABA SONANDO
     reanudarMusicaFondo = !musica.paused;
 
-    // PAUSAR LA MÚSICA DE FONDO
     musica.pause();
     actualizarBotonMusicaFondo();
 
     cancionActual = cancion;
 
     cancion.play()
-        .then(() => {
-            actualizarCorazon();
-        })
+        .then(actualizarCorazon)
         .catch(error => {
 
             console.error("No se pudo reproducir la canción especial:", error);
@@ -182,22 +170,18 @@ function iniciarCancionEspecial(cancion) {
             actualizarCorazon();
 
             if (reanudarMusicaFondo) {
-
                 musica.play()
                     .then(actualizarBotonMusicaFondo)
                     .catch(() => {});
-
             }
 
             reanudarMusicaFondo = false;
-
         });
 }
 
 // CONTROLAR EL CORAZÓN PRINCIPAL
 function controlarCorazon() {
 
-    // PRIMER TOQUE: REVELAR EL MENSAJE
     if (!mensajeRevelado) {
 
         mensajeRevelado = true;
@@ -205,32 +189,34 @@ function controlarCorazon() {
         indicacionCorazon.style.display = "none";
         contenidoSorpresa.classList.remove("contenido-oculto");
 
-        // DÍA 2: INICIAR SU CANCIÓN ESPECIAL
         if (diaActual === 2) {
             iniciarCancionEspecial(musicaDia2);
             return;
         }
 
-        // DÍA 5: INICIAR SU CANCIÓN ESPECIAL
         if (diaActual === 5) {
             iniciarCancionEspecial(musicaDia5);
             return;
         }
 
-        // DÍA 6: MOSTRAR LA PLAYLIST
         if (diaActual === 6) {
             botonPlaylistDia6.style.display = "inline-block";
         }
 
-        // LOS DEMÁS DÍAS UTILIZAN LA MÚSICA DE FONDO
-        if (musica.paused) {
+        // MOSTRAR EL CUPÓN ESPECIAL DEL DÍA 9
+        if (diaActual === 9) {
+            contenidoSorpresa.style.display = "none";
+            imagenCuponDia9.style.display = "block";
+            textoCuponDia9.style.display = "block";
+            botonDescargarCupon.style.display = "inline-block";
+        }
 
+        if (musica.paused) {
             musica.play()
                 .then(actualizarBotonMusicaFondo)
                 .catch(error => {
                     console.error("No se pudo reproducir la música de fondo:", error);
                 });
-
         }
 
         return;
@@ -243,26 +229,21 @@ function controlarCorazon() {
             ? musicaDia2
             : musicaDia5;
 
-        // SI LA CANCIÓN ESTÁ SONANDO, PAUSARLA
         if (!cancionEspecial.paused) {
 
             cancionEspecial.pause();
             actualizarCorazon();
 
-            // REANUDAR LA MÚSICA DE FONDO SI ESTABA SONANDO ANTES
             if (reanudarMusicaFondo) {
-
                 musica.play()
                     .then(actualizarBotonMusicaFondo)
                     .catch(() => {});
-
             }
 
             reanudarMusicaFondo = false;
             return;
         }
 
-        // SI LA CANCIÓN ESTÁ PAUSADA, REPRODUCIRLA OTRA VEZ
         reanudarMusicaFondo = !musica.paused;
 
         musica.pause();
@@ -277,20 +258,16 @@ function controlarCorazon() {
         return;
     }
 
-    // EN LOS DEMÁS DÍAS, EL CORAZÓN CONTROLA LA MÚSICA DE FONDO
+    // LOS DEMÁS DÍAS CONTROLAN LA MÚSICA DE FONDO
     if (musica.paused) {
-
         musica.play()
             .then(actualizarBotonMusicaFondo)
             .catch(error => {
                 console.error("No se pudo reproducir la música:", error);
             });
-
     } else {
-
         musica.pause();
         actualizarBotonMusicaFondo();
-
     }
 }
 
@@ -303,15 +280,12 @@ dias.forEach((dia) => {
 
         const numeroDia = Number(dia.dataset.day);
 
-        // COMPROBAR SI EL DÍA ESTÁ DISPONIBLE
+        // BLOQUEAR LOS DÍAS QUE TODAVÍA NO LLEGAN
         if (!diaEstaDisponible(numeroDia)) {
-
             mensajeBloqueado.style.display = "flex";
             return;
-
         }
 
-        // DETENER LA CANCIÓN DE LA CASILLA ANTERIOR
         detenerCancionEspecial(true);
 
         diaActual = numeroDia;
@@ -319,8 +293,13 @@ dias.forEach((dia) => {
 
         tituloSorpresa.textContent = `🎁 Día ${numeroDia} 🎁`;
         contenidoSorpresa.textContent = sorpresas[numeroDia] ?? "";
+        contenidoSorpresa.style.display = "block";
 
-        // OCULTAR EL MENSAJE HASTA TOCAR EL CORAZÓN
+        // OCULTAR LOS ELEMENTOS DEL CUPÓN AL ABRIR CUALQUIER DÍA
+        imagenCuponDia9.style.display = "none";
+        textoCuponDia9.style.display = "none";
+        botonDescargarCupon.style.display = "none";
+
         contenidoSorpresa.classList.add("contenido-oculto");
 
         indicacionCorazon.style.display = "block";
@@ -328,14 +307,11 @@ dias.forEach((dia) => {
 
         botonCorazonRevelar.classList.remove("musica-activa");
 
-        // OCULTAR LA PLAYLIST HASTA REVELAR EL MENSAJE
         botonPlaylistDia6.style.display = "none";
 
         actualizarBotonMusicaFondo();
 
-        // ABRIR LA VENTANA
         ventanaSorpresa.style.display = "flex";
-
     });
 
 });
@@ -349,17 +325,13 @@ musicaDia2.addEventListener("ended", () => {
         actualizarCorazon();
 
         if (reanudarMusicaFondo) {
-
             musica.play()
                 .then(actualizarBotonMusicaFondo)
                 .catch(() => {});
-
         }
 
         reanudarMusicaFondo = false;
-
     }
-
 });
 
 // CUANDO TERMINA LA CANCIÓN DEL DÍA 5
@@ -371,17 +343,13 @@ musicaDia5.addEventListener("ended", () => {
         actualizarCorazon();
 
         if (reanudarMusicaFondo) {
-
             musica.play()
                 .then(actualizarBotonMusicaFondo)
                 .catch(() => {});
-
         }
 
         reanudarMusicaFondo = false;
-
     }
-
 });
 
 // CERRAR MENSAJE DE DÍA BLOQUEADO
@@ -395,15 +363,12 @@ mensajeBloqueado.addEventListener("click", (evento) => {
     if (evento.target === mensajeBloqueado) {
         mensajeBloqueado.style.display = "none";
     }
-
 });
 
 // CERRAR VENTANA DE SORPRESAS
 function cerrarVentanaSorpresa() {
-
     detenerCancionEspecial(true);
     ventanaSorpresa.style.display = "none";
-
 }
 
 cerrarSorpresa.addEventListener("click", cerrarVentanaSorpresa);
@@ -414,5 +379,4 @@ ventanaSorpresa.addEventListener("click", (evento) => {
     if (evento.target === ventanaSorpresa) {
         cerrarVentanaSorpresa();
     }
-
 });

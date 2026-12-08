@@ -86,7 +86,6 @@
                 Toca el corazón para poder leer ❤️
             </p>
 
-            <!-- CORAZÓN PARA REVELAR EL MENSAJE -->
             <button
                 id="boton-corazon-revelar"
                 class="boton-corazon"
@@ -99,37 +98,35 @@
 
             <div class="regalo">🎁</div>
 
-            <!-- MENSAJE OCULTO HASTA TOCAR EL CORAZÓN -->
             <p id="contenido-sorpresa" class="contenido-oculto"></p>
 
-            <!-- CANCIÓN DEL DÍA 2 -->
-            <button
-                id="boton-cancion-dia2"
-                class="boton-corazon boton-corazon-cancion"
-                type="button"
-                aria-label="Reproducir canción del día 2"
-                title="Reproducir canción"
-                style="display: none;"
+            <!-- CUPÓN ESPECIAL DEL DÍA 9 -->
+            <img
+                id="imagen-cupon-dia9"
+                src="images/cupon.png"
+                alt="Cupón especial para ti"
             >
-                ❤️
-            </button>
 
+            <!-- ESPACIO PARA ESCRIBIR TU TEXTO -->
+           <p id="texto-cupon-dia9">
+                 Un coponcito para cuando nos veamos, Te amoo.
+            </p>
+
+            <!-- BOTÓN PARA DESCARGAR EL CUPÓN -->
+            <a
+                id="boton-descargar-cupon"
+                href="images/cupon.png"
+                download="Mi-cupon-especial.png"
+            >
+                ♡ Descargar mi cupón ♡
+            </a>
+
+            <!-- CANCIÓN DEL DÍA 2 -->
             <audio id="musica-dia2" preload="none">
                 <source src="audio/dia2.mp3" type="audio/mpeg">
             </audio>
 
             <!-- CANCIÓN DEL DÍA 5 -->
-            <button
-                id="boton-cancion-dia5"
-                class="boton-corazon boton-corazon-cancion"
-                type="button"
-                aria-label="Reproducir canción del día 5"
-                title="Reproducir canción"
-                style="display: none;"
-            >
-                ❤️
-            </button>
-
             <audio id="musica-dia5" preload="none">
                 <source src="audio/dia5.mp3" type="audio/mpeg">
             </audio>
@@ -154,7 +151,6 @@
     <footer>
         <p>Hecho con mucho amor para mi pequitas ♡</p>
 
-        <!-- CONTROL DE MÚSICA DE FONDO -->
         <button id="boton-musica-fondo" type="button">
             ♫ Música de fondo: reproducir
         </button>
