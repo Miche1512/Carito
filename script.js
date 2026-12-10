@@ -29,8 +29,10 @@ let mensajeRevelado = false;
 let diaActual = null;
 let reanudarMusicaFondo = false;
 
+
 // MENSAJES DE LAS SORPRESAS
 const sorpresas = {
+
     1: "Holi cariño mio, ¡feliz inicio de mes corazón! prepare esto para ti para que cada dia que vayas abriendo cada mensaje sientas todo mi amor hacia a ti, esta carta va a ser un tipo SE QUE ESTAS DORMIDA PERO... pero quiero que sepas lo mucho k te amo y que en todo momento estas en mi mente amor mio, me encanta escucharte dormir, te escuchas tan linda para mi es una forma de sentirte cerca de mi, cada llamada que hacemos por las noches por alguna razon me ayuda a dormir, pq cuando no hacemos llamada no puedo dormir o se me dificulta dormirme luego, necesito saber que estas conmigo atravez de la llamada, pero meno jsjs prepare todo esto para ti, pq quiero que te sientas amada cada dia por mi, porque no todos los dias puedo estar contigo, haci que busque una forma de poder hacer especial este mes y encontre esto,empece a crear la pagina sabiendo k se me iba a dificultar un poco pero eso no va a ser obstaculo para poder hacer especial estos dias, creeme que ahorita k son las 12 de la noche ando peleandome para que esto salga a la perfeccion, quiero hacer de todos estos dias algo especial, amor mio quiero k te des cuenta k nadie te va a amar como yo lo hago, yo voy a esforzarme cada dia para poder demostrarte todo mi amor, pq no quiero k llegues a aburrirte de mi y puede k se escuche un poco obsesivo? (no recuerdo la palabra correcta jajaj) quiero k te des cuenta k ndie mas podra amarte tanto como yo lo hago, en fin cada casilla se abrira de acuerdo al dia haci k no puedes abrir todas de un jalón jaja te va a tocar abrir cada casilla durante los 24 dias, espero te guste cada pequeña cosa que prepare para ti, te amo cariño mio, nos vemos en el dia 2 ",
 
     2: "Recuerdas la canción? es obvio k si jaja bno esta canción se me hizo algo especial para nosotras dos, se como empezo todo lo nuestro y de alguna u otra forma estuvo mal lo que hicimos, aun haci no me arrepiento pq todo eso me llevo a estar con el amor de mi vida osea tu, bno en ese momento eramos Secreto de Amor jsjs y... para ser sincera en esa epoca no me gustaba del todo estar escondiendonos pq yo queria k todos se enteraran de que estabamos juntas, para haci yo poder tenerte para mi sola y como ya sabes tambien en ese tiempo la vdd no me creia nd de lo k estaba pasando para mi era un sueño, mas bien sigue siendo un sueño, si yo pudiera contarle todo lo k pasamos a mi yo de ese momento, un momento antes de k me hablaras, no me creeria absolutamente nd, pq para mi eras alguien inalcanzable, alguien que jamas se iba a fijar en alguien como yo, tambien en ese entonces solo podia verte de lejos y te veias de una manera tan seria y ruda, pero una vez conociendote y pasar mis dias a tu lado me di cuenta k de seria y ruda no tienes nd, puede k si un poco pero conmigo no, eres absolutamnete lo contrario, eres una niña tan adorable y tan tierna, me encanto descubrir esa parte de ti, buenoo regresando al tema jaja esta cancion cada que la escucho siempre terminas en mi mente, tambien se vienen esos recuerdos de cuando estabas aun en la uni y aqui en xico, cuando te admiraba a lo lejos deseando poder besarte delante de todos, cuando cruzabamos miradas y yo con una pequeña mirada tuya me ponia nerviosa (aun me pones nerviosa) y pues nose esta canción me hace recordar muchas cosas pero todos esos pensamientos te pertenencen y me alegra tanto de que ya no seas mi Secreto de Amor. Nos vemos en el siguiente dia cariño, Te amo amor mio ",
@@ -49,7 +51,7 @@ const sorpresas = {
 
     9: "",
 
-    10: "Hoy quiero recordarte que no solamente te amo, también te admiro, admiro tu esfuerzo, tus ganas de salir adelante, la manera en que persigues tus objetivos y esa parte de ti que quizá no siempre muestras, pero que sé que existe y que lucha incluso cuando las cosas no son sencillas, no necesitas ser perfecta, ni tener todo resuelto, ni demostrarme constantemente que puedes con todo, para mí eres valiosa incluso en tus días difíciles, incluso cuando estás cansada, incluso cuando no sabes qué hacer, cuando sientes que tu dia a sido estresante o k te sientas decaida, quiero k recuerdes k yo aqui siempre estare apoyandote y k hay una personita que siempre te tiene en mente y siempre va a estar preocupada por ti, quiero tambien que tengas en cuenta que estoy inmensamente orgullosa de ti y que me encanta la mujer que eres y la que estás construyendo. Te amo amorcito",
+    10: "Bienvenida al dia 10, hoy paso a decirte unas cositas, bien te confieso k es la primera vez k siento muchas emociones con una persona, es la primera vez k realmente siento k estoy amando y recibiendo mucho mucho amor, por primera vez me siento tan amada y haci como yo me siento amada espero k tu tambien te sientas amada por mi. Me encanta probar muchas cosas contigo, incluso cuando hacemos el aloviu jsjs es k amoor, lo haces tan bieeen y tu te vez taan bien, cada que c me vienen todos los flashback de lo k hemos hecho me hace sentir cositas de mujer JAJA, a lo k voy es k solo contigo siento una gran conexión y un gran amor, no importa en la situacion k estemos en todo momento siento todo tu amor hacia a mi, ya sea comiendo, mientras caminamos, cuando solo estamos acostadas, cuando estamos durmiendo, cuando estamos haciendo el aloviu e incluso sin estar haciendo nd, me siento tan protegida y amada por ti. Gracias por amarme tanto.",
 
     11: "otro dibujitopara mi bonita, quise hacer k fueramos nosotras, espero te guste. Te amoooo",
     12: "Vales k puedes canjear jsjs",
@@ -61,7 +63,7 @@ const sorpresas = {
     16: "Eres mi regalo favorito.",
     17: "Quiero vivir muchísimas Navidades contigo.",
 
-    18: "YA TENEMOS UN AÑO SIENDO NOVIAAAAS Te amo te amo te amo te amo te amo te mao te amo te amo te amo te amooooooooo jsjsjs, bno hoy paso a recordarte algunas cositas que me gustan muchísimo de ti. Para empezar me gustan, me encantaaaan tus pecas, tus manos, tu sonrisa, tu manera de mirarme con esos hermosos ojos k tienes, la manera en que buscas cada momento para ponerme nerviosa, me encanta verte cuando estas emocionada por algo k te gusta, cuando me cuentas cosas y hasta cuando haces alguna tontería y terminas haciéndome reír, me encantan tu labios y lo suabes k son mientras me besas, realmente aveces me cuestiono pq me tienes k gustar tanto, despues recuerdo todo lo que haces por mi y todo el amor que me das y amo realmente amo estar enamorada de ti, me gusta abrazarte mientras dormimos y k tu me abraces, me siento tan segura en tus brazos, es tan comodo estar entre tus brazos k me quedo dormida completamente en un instante, me gusta mucho tu aroma y eso lo sabes perfectamente, me encanta la suavidad de tu piel, me encanta cuando me haces cosquillas aunque aveces ya no aguante, me gusta estar haci contigo y pasar mi tiempo a tu lado, gracias por todo amor mio, Te amo",
+    18: "YA TENEMOS UN AÑO SIENDO NOVIAAAAS Te amo te amo te amo te amo te amo te mao te amo te amo te amo te amo te amooooooooo jsjsjs, bno hoy paso a recordarte algunas cositas que me gustan muchísimo de ti. Para empezar me gustan, me encantaaaan tus pecas, tus manos, tu sonrisa, tu manera de mirarme con esos hermosos ojos k tienes, la manera en que buscas cada momento para ponerme nerviosa, me encanta verte cuando estas emocionada por algo k te gusta, cuando me cuentas cosas y hasta cuando haces alguna tontería y terminas haciéndome reír, me encantan tu labios y lo suabes k son mientras me besas, realmente aveces me cuestiono pq me tienes k gustar tanto, despues recuerdo todo lo que haces por mi y todo el amor que me das y amo realmente amo estar enamorada de ti, me gusta abrazarte mientras dormimos y k tu me abraces, me siento tan segura en tus brazos, es tan comodo estar entre tus brazos k me quedo dormida completamente en un instante, me gusta mucho tu aroma y eso lo sabes perfectamente, me encanta la suavidad de tu piel, me encanta cuando me haces cosquillas aunque aveces ya no aguante, me gusta estar haci contigo y pasar mi tiempo a tu lado, gracias por todo amor mio, Te amo",
 
     19: "",
     20: "",
@@ -72,11 +74,14 @@ const sorpresas = {
     24: "Y llegamos al último día de este pequeño calendario. Si estás leyendo esto significa k hemos llegado a Navidad y aunque me encantaría estar contigo, abrazarte, darte un beso y pasar este día a tu lado, esta vez nos toca vivirlo a la distancia. No quiero k esta carta sea solamente para decirte cuanto me duele no poder estar contigo, porque aunque si te extraño y desearia tenerte cerquita, tambien quiero k hoy recuerdes algo mucho más importante, no estas sola en este dia, pq mi amor por ti tambien este contigo me gustaria que pudieras imaginar k mientras lees esto estoy abrazándote por detrás, acomodando mi cabeza cerquita de ti y diciéndote lo mucho k te amo, que por un ratito olvides que hay kilómetros entre nosotras y sientas k estoy ahi acompañándote, sonriendo contigo y disfrutando de verte feliz. Esta Navidad es especial para mí porque es una de las tantas que quiero compartir contigo en el futuro. Quiero que algún día podamos pasar estas fechas juntas sin tener k despedirnos, sin contar los días para volver a vernos, sin que un abrazo tenga que esperar. Quiero k podamos decorar nuestro espacio, elegir qué vamos a cenar, hacer tonterías, tomarnos fotografías y crear nuestras propias tradiciones. Pero mientras ese momento llega, quiero que sepas que agradezco profundamente tenerte en mi vida. Que incluso a la distancia, eres una de las personas más importantes para mí. Que no necesito estar a tu lado físicamente para sentir todo lo k significas, aunque sí necesite tus abrazos en este momento y de vez en cuando porque, siendo sincera no hay nada k me guste más k tenerte entre mis brazos. Gracias por este año, por nuestro primer aniversario, por cada momento compartido y por todos los k todavía nos esperan. Espero k hoy tengas un día bonito, k sonrías mucho, que te sientas querida, k recibas abrazos y que nunca olvides que hay alguien que te ama profundamente y k tiene muchísimas ganas de compartir una vida contigo. Si pudiera pedir un regalo esta Navidad, pediría estar contigo. Pero si no puedo tenerlo hoy, entonces pediría que el tiempo nos permita cumplir todos esos sueños que hemos hablado, que podamos seguir creciendo juntas y k nunca nos falten motivos para elegirnos. Feliz Navidad, amorcito. Te mando el abrazo más grande que tengo, muchos besitos como puedas imaginar y todo mi amor, que hoy como todos los días, es tuyo. Te amo mi niña bonita. Feliz Navidad, y ojalá que la próxima podamos abrazarnos mientras nos decimos esto en persona."
 };
 
+
 // VOLUMEN DE LA MÚSICA DE FONDO
 musica.volume = 0.25;
 
-// COMPROBAR SI LA CASILLA YA SE PUEDE ABRIR
+
+// BLOQUEAR LAS CASILLAS HASTA SU FECHA CORRESPONDIENTE
 function diaEstaDisponible(numeroDia) {
+
     const partesFecha = new Intl.DateTimeFormat("en-CA", {
         timeZone: "America/Mexico_City",
         year: "numeric",
@@ -94,12 +99,14 @@ function diaEstaDisponible(numeroDia) {
     return fechaActual >= fechaCasilla;
 }
 
+
 // ACTUALIZAR BOTÓN DE MÚSICA DE FONDO
 function actualizarBotonMusicaFondo() {
     botonMusicaFondo.textContent = musica.paused
         ? "♫ Música de fondo: reproducir"
         : "♫ Música de fondo: pausar";
 }
+
 
 // CONTROL MANUAL DE LA MÚSICA DE FONDO
 botonMusicaFondo.addEventListener("click", () => {
@@ -116,6 +123,7 @@ botonMusicaFondo.addEventListener("click", () => {
     }
 });
 
+
 // ACTUALIZAR LA APARIENCIA DEL CORAZÓN PRINCIPAL
 function actualizarCorazon() {
 
@@ -127,6 +135,7 @@ function actualizarCorazon() {
         botonCorazonRevelar.title = "Reproducir canción";
     }
 }
+
 
 // DETENER LA CANCIÓN ESPECIAL
 function detenerCancionEspecial(reanudarFondo = true) {
@@ -149,6 +158,7 @@ function detenerCancionEspecial(reanudarFondo = true) {
 
     reanudarMusicaFondo = false;
 }
+
 
 // INICIAR LA CANCIÓN ESPECIAL DEL DÍA
 function iniciarCancionEspecial(cancion) {
@@ -179,6 +189,7 @@ function iniciarCancionEspecial(cancion) {
         });
 }
 
+
 // CONTROLAR EL CORAZÓN PRINCIPAL
 function controlarCorazon() {
 
@@ -188,6 +199,14 @@ function controlarCorazon() {
 
         indicacionCorazon.style.display = "none";
         contenidoSorpresa.classList.remove("contenido-oculto");
+
+        // SORPRESA DEL DÍA 9: MOSTRAR CUPÓN
+        if (diaActual === 9) {
+            contenidoSorpresa.style.display = "none";
+            imagenCuponDia9.style.display = "block";
+            textoCuponDia9.style.display = "block";
+            botonDescargarCupon.style.display = "inline-block";
+        }
 
         if (diaActual === 2) {
             iniciarCancionEspecial(musicaDia2);
@@ -201,14 +220,6 @@ function controlarCorazon() {
 
         if (diaActual === 6) {
             botonPlaylistDia6.style.display = "inline-block";
-        }
-
-        // MOSTRAR EL CUPÓN ESPECIAL DEL DÍA 9
-        if (diaActual === 9) {
-            contenidoSorpresa.style.display = "none";
-            imagenCuponDia9.style.display = "block";
-            textoCuponDia9.style.display = "block";
-            botonDescargarCupon.style.display = "inline-block";
         }
 
         if (musica.paused) {
@@ -271,7 +282,9 @@ function controlarCorazon() {
     }
 }
 
+
 botonCorazonRevelar.addEventListener("click", controlarCorazon);
+
 
 // ABRIR LAS SORPRESAS
 dias.forEach((dia) => {
@@ -280,7 +293,7 @@ dias.forEach((dia) => {
 
         const numeroDia = Number(dia.dataset.day);
 
-        // BLOQUEAR LOS DÍAS QUE TODAVÍA NO LLEGAN
+        // COMPROBAR SI LA CASILLA YA ESTÁ DISPONIBLE
         if (!diaEstaDisponible(numeroDia)) {
             mensajeBloqueado.style.display = "flex";
             return;
@@ -292,15 +305,19 @@ dias.forEach((dia) => {
         mensajeRevelado = false;
 
         tituloSorpresa.textContent = `🎁 Día ${numeroDia} 🎁`;
-        contenidoSorpresa.textContent = sorpresas[numeroDia] ?? "";
-        contenidoSorpresa.style.display = "block";
 
-        // OCULTAR LOS ELEMENTOS DEL CUPÓN AL ABRIR CUALQUIER DÍA
+        // EL TEXTO ORIGINAL DEL DÍA 9 SE RESERVA PARA EL CUPÓN
+        contenidoSorpresa.textContent = numeroDia === 9
+            ? ""
+            : (sorpresas[numeroDia] ?? "");
+
+        contenidoSorpresa.classList.add("contenido-oculto");
+        contenidoSorpresa.style.display = "";
+
+        // OCULTAR EL CUPÓN AL ABRIR CUALQUIER DÍA
         imagenCuponDia9.style.display = "none";
         textoCuponDia9.style.display = "none";
         botonDescargarCupon.style.display = "none";
-
-        contenidoSorpresa.classList.add("contenido-oculto");
 
         indicacionCorazon.style.display = "block";
         botonCorazonRevelar.style.display = "inline-block";
@@ -315,6 +332,7 @@ dias.forEach((dia) => {
     });
 
 });
+
 
 // CUANDO TERMINA LA CANCIÓN DEL DÍA 2
 musicaDia2.addEventListener("ended", () => {
@@ -334,6 +352,7 @@ musicaDia2.addEventListener("ended", () => {
     }
 });
 
+
 // CUANDO TERMINA LA CANCIÓN DEL DÍA 5
 musicaDia5.addEventListener("ended", () => {
 
@@ -352,10 +371,12 @@ musicaDia5.addEventListener("ended", () => {
     }
 });
 
+
 // CERRAR MENSAJE DE DÍA BLOQUEADO
 cerrarMensaje.addEventListener("click", () => {
     mensajeBloqueado.style.display = "none";
 });
+
 
 // CERRAR MENSAJE BLOQUEADO AL HACER CLIC FUERA
 mensajeBloqueado.addEventListener("click", (evento) => {
@@ -365,13 +386,16 @@ mensajeBloqueado.addEventListener("click", (evento) => {
     }
 });
 
+
 // CERRAR VENTANA DE SORPRESAS
 function cerrarVentanaSorpresa() {
     detenerCancionEspecial(true);
     ventanaSorpresa.style.display = "none";
 }
 
+
 cerrarSorpresa.addEventListener("click", cerrarVentanaSorpresa);
+
 
 // CERRAR AL HACER CLIC FUERA DE LA VENTANA
 ventanaSorpresa.addEventListener("click", (evento) => {
