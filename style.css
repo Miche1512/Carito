@@ -18,14 +18,8 @@ header {
     border-bottom: 8px solid #35694D;
 }
 
-header h1 {
-    margin: 0;
-    font-size: 32px;
-}
-
-header p {
-    font-size: 17px;
-}
+header h1 { margin: 0; font-size: 32px; }
+header p { font-size: 17px; }
 
 /* BIENVENIDA */
 .bienvenida {
@@ -34,15 +28,8 @@ header p {
     margin: auto;
 }
 
-.bienvenida h2 {
-    color: #C94040;
-    font-size: 26px;
-}
-
-.bienvenida p {
-    font-size: 17px;
-    line-height: 1.6;
-}
+.bienvenida h2 { color: #C94040; font-size: 26px; }
+.bienvenida p { font-size: 17px; line-height: 1.6; }
 
 /* DECORACIÓN DE SNOOPY */
 .decoracion-navidad {
@@ -147,34 +134,17 @@ footer {
     filter: drop-shadow(0 4px 4px #00000030);
 }
 
-.boton-corazon:hover {
-    transform: scale(1.2);
-}
+.boton-corazon:hover { transform: scale(1.2); }
+.boton-corazon:active { transform: scale(0.95); }
+.boton-corazon.musica-activa { animation: latido 1s infinite; }
 
-.boton-corazon:active {
-    transform: scale(0.95);
-}
-
-/* CORAZÓN CUANDO LA CANCIÓN ESTÁ SONANDO */
-.boton-corazon.musica-activa {
-    animation: latido 1s infinite;
-}
-
-/* ANIMACIÓN DE LATIDO */
 @keyframes latido {
-    0%, 100% {
-        transform: scale(1);
-    }
-
-    50% {
-        transform: scale(1.15);
-    }
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.15); }
 }
 
 /* CONTENIDO OCULTO */
-.contenido-oculto {
-    display: none;
-}
+.contenido-oculto { display: none; }
 
 /* BOTÓN DE PLAYLIST */
 #boton-playlist-dia6 {
@@ -239,6 +209,59 @@ footer {
     transform: scale(1.05);
 }
 
+/* IMAGEN DEL DÍA 11 */
+#imagen-dia11 {
+    display: none;
+    width: 100%;
+    max-width: 320px;
+    height: auto;
+    margin: 15px auto 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px #00000025;
+}
+
+/* BOTÓN PARA DESCARGAR EL DIBUJO DEL DÍA 11 */
+#boton-descargar-dia11 {
+    display: none;
+    background-color: #35694D;
+    color: white;
+    border-radius: 25px;
+    padding: 12px 20px;
+    margin: 5px 5px 20px;
+    font-family: Georgia, serif;
+    font-size: 15px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#boton-descargar-dia11:hover {
+    background-color: #C94040;
+    transform: scale(1.05);
+}
+
+/* IMAGEN DE SNOOPY DEL DÍA 13 */
+#imagen-dia13 {
+    display: none;
+    width: 100%;
+    max-width: 320px;
+    height: auto;
+    margin: 15px auto 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px #00000025;
+}
+
+/* FOTO DEL DÍA 14 */
+#imagen-dia14 {
+    display: none;
+    width: 100%;
+    max-width: 320px;
+    height: auto;
+    margin: 15px auto 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px #00000025;
+}
+
 /* NIEVE */
 body::before {
     content: "";
@@ -258,9 +281,7 @@ body::before {
 }
 
 @keyframes nieve {
-    to {
-        transform: translateY(50%);
-    }
+    to { transform: translateY(50%); }
 }
 
 /* VENTANAS DE MENSAJES Y SORPRESAS */
@@ -317,8 +338,7 @@ body::before {
 }
 
 /* BOTONES PARA CERRAR */
-#cerrar-mensaje,
-#cerrar-sorpresa {
+#cerrar-mensaje, #cerrar-sorpresa {
     background-color: #C94040;
     color: white;
     border: none;
@@ -329,16 +349,13 @@ body::before {
     transition: 0.3s;
 }
 
-#cerrar-mensaje:hover,
-#cerrar-sorpresa:hover {
+#cerrar-mensaje:hover, #cerrar-sorpresa:hover {
     background-color: #35694D;
     transform: scale(1.05);
 }
 
 /* BARRA DE DESPLAZAMIENTO */
-.modal-contenido::-webkit-scrollbar {
-    width: 7px;
-}
+.modal-contenido::-webkit-scrollbar { width: 7px; }
 
 .modal-contenido::-webkit-scrollbar-track {
     background: #F4E9D5;
@@ -359,23 +376,13 @@ body::before {
 
 /* ANIMACIÓN DE APARICIÓN */
 @keyframes aparecer {
-    from {
-        opacity: 0;
-        transform: scale(0.8);
-    }
-
-    to {
-        opacity: 1;
-        transform: scale(1);
-    }
+    from { opacity: 0; transform: scale(0.8); }
+    to { opacity: 1; transform: scale(1); }
 }
 
 /* DISEÑO PARA CELULARES */
 @media (max-width: 600px) {
-
-    header h1 {
-        font-size: 25px;
-    }
+    header h1 { font-size: 25px; }
 
     .calendario {
         grid-template-columns: repeat(4, 1fr);
@@ -383,24 +390,15 @@ body::before {
         padding: 12px;
     }
 
-    .dia {
-        min-height: 70px;
-        font-size: 21px;
-    }
+    .dia { min-height: 70px; font-size: 21px; }
+    .bienvenida h2 { font-size: 23px; }
+    .modal-contenido { padding: 25px 18px; }
+    .boton-corazon { font-size: 60px; }
 
-    .bienvenida h2 {
-        font-size: 23px;
-    }
-
-    .modal-contenido {
-        padding: 25px 18px;
-    }
-
-    .boton-corazon {
-        font-size: 60px;
-    }
-
-    #imagen-cupon-dia9 {
+    #imagen-cupon-dia9,
+    #imagen-dia11,
+    #imagen-dia13,
+    #imagen-dia14 {
         max-width: 100%;
     }
 }

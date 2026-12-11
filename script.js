@@ -14,6 +14,13 @@ const cerrarMensaje = document.getElementById("cerrar-mensaje");
 
 const musicaDia2 = document.getElementById("musica-dia2");
 const musicaDia5 = document.getElementById("musica-dia5");
+const musicaDia11 = document.getElementById("musica-dia11");
+const musicaDia14 = document.getElementById("musica-dia14");
+
+const imagenDia11 = document.getElementById("imagen-dia11");
+const botonDescargarDia11 = document.getElementById("boton-descargar-dia11");
+const imagenDia13 = document.getElementById("imagen-dia13");
+const imagenDia14 = document.getElementById("imagen-dia14");
 
 const botonPlaylistDia6 = document.getElementById("boton-playlist-dia6");
 
@@ -53,10 +60,13 @@ const sorpresas = {
 
     10: "Bienvenida al dia 10, hoy paso a decirte unas cositas, bien te confieso k es la primera vez k siento muchas emociones con una persona, es la primera vez k realmente siento k estoy amando y recibiendo mucho mucho amor, por primera vez me siento tan amada y haci como yo me siento amada espero k tu tambien te sientas amada por mi. Me encanta probar muchas cosas contigo, incluso cuando hacemos el aloviu jsjs es k amoor, lo haces tan bieeen y tu te vez taan bien, cada que c me vienen todos los flashback de lo k hemos hecho me hace sentir cositas de mujer JAJA, a lo k voy es k solo contigo siento una gran conexión y un gran amor, no importa en la situacion k estemos en todo momento siento todo tu amor hacia a mi, ya sea comiendo, mientras caminamos, cuando solo estamos acostadas, cuando estamos durmiendo, cuando estamos haciendo el aloviu e incluso sin estar haciendo nd, me siento tan protegida y amada por ti. Gracias por amarme tanto.",
 
-    11: "otro dibujitopara mi bonita, quise hacer k fueramos nosotras, espero te guste. Te amoooo",
-    12: "Vales k puedes canjear jsjs",
-    13: "Me encanta ser tu persona.",
-    14: "Cada día encuentro una razón más para amarte.",
+    11: "Dibujito para mi bonita, quise hacer k fueramos nosotras, espero te guste. Te amoooo",
+
+    12: "Holi mi vida, hasta ahora solo te digo lo mucho k te amo y demas, hoy quiero decirte Gracias, Gracias por estar conmigo en mis momento donde aveces siento k mi mundo c me va abajo, gracias por todo el apoyo k me das, por ser tan atenta conmigo y por siempre darme mi lugar, gracias por todo el amor k me das, pq me sigues amando con tanta intensidad todos los dias, no importa si uno de esos dias haya sido muy agotador, me sigues amando con tanta intensidad, gracias por querer siempre solucionar las cosas entre nosotras cada que tenemos un mal entendido y no solo hacer como si nd, gracias por siempre comunicarte conmigo, gracias por cada detalle k me das, gracias por siempre consentirme, gracias por presentarme a tu familia y hacerme parte de ella. Simplemente Gracias amor mio, Gracias por compartir tu vida con la mia, Te amooo.",
+
+    13: "Para este dia vas a tener un deseo, Me vas a decir una cosa que quieras de mi para ti, no importa k sea amor yo lo hare, lo prometo, solo pidemelo.\n\nEsto deseo solo es para el dia de hoy, haci k me lo tienes k decir justamente hoy.",
+
+    14: "Mañana hacemos un año, un año de ser novias y no sabes lo mucho k me emociona, esta es la primera foto k tenemos siendo pareja, recuerdas el dia? ese dia se nos acercaron unas niñas y nos empezaron a hacer burla, despues les pediste k nos tomaran una foto, talvez ese dia no fue como lo planeaste, pero aun haci para mi fue algo sumamente especial, pq por fin nos convertimos en nosotras, porfin podia presumirte y decirle a todos k tu y yo somos novias, ese dia sinceramente queria llorar y estaba muy muy nerviosa, pero todos esos nervios se fueron poco a poco cuando me besaste, al menos no sucedio como nuestro primer beso jsjs que ese dia si estaba super nerviosa y no me salia ni una sola palabra, segun tu para k se me fueran los nervios me besaste pero solo me puse mucho mas nerviosa, pero bno para mi ese dia fue tan especial y tan lindo, ese dia me la pase muy muy bien contigo (todos los dias) y pues nd solo te doy las gracias por elegirme como tu novia",
 
     15: "HOLI MI VIDA HERMOSA estamos haciendo UN AÑO ahhh no sabes lo feliz k soy. Un año de ser novias, un año de poder llamarte mi amor y de tener la dicha de compartir contigo tantas cosas que la vdd jamás pensé que llegaría a significar tanto para mí. No sé exactamente cómo comenzar esta carta, porque siento que un año puede parecer poco cuando lo comparas con toda una vida, pero para mí ha sido suficiente para descubrir lo mucho que puedo amar a una persona, lo mucho que puede significar su presencia y lo bonito que es encontrar a alguien con quien deseas compartir tus días. A veces recuerdo cómo comenzó todo, como solo nos podiamos ver de lejos, como nuestras vidas fueron tomando caminos que de alguna manera terminaron acercándonos. Y aunque nuestra historia no comenzo de una manera más sencilla, hoy no quiero quedarme unicamente en como llegamos aqui, sino en todo lo que hemos decidido construir desde que somos nosotras y aoesar de que también hemos tenido momentos difíciles, días en los que la distancia pesa, momentos en los que hemos tenido que aprender a entendernos, a hablar, a escucharnos y a encontrar la manera de resolver las cosas juntas, también hemos tenido tantos momentos bonitos que quisiera poder guardarlos todos en un lugar donde nunca se pierdan. Gracias amor mio por permitirme amarte, gracias por cada abrazo, cada beso, cada risa, cada detalle y cada momento en el que me has permitido formar parte de tu vida, gracias por confiar en mi, por compartir tus dias conmigo y por hacerme sentir que este amor tambien puede convertirse en un hogar, gracias por todo amor mio. Quiero seguir siendo tu novia y en un futuro ser tu esposa, tambien quiero formar una familia, deseotanto eso contigo, nose como expresarme correctamente y como demostrarte lo mucho que te amo, pero espero que con todas mis palabras te des cuenta de todo el amor que siento por ti. Haci mismo quiero que sepas que estoy muy orgullosa de ti, estoy tan orgullosa de la mujer que eres. me creerias si te dijera que en este momento en el que estoy escribiendo esto estoy llorando? pues haci es estuve llorando, pq me haces tan feliz, Carol, Carolina realmente me haces muy feliz, nose como poder explicarte lo mucho k me haces feliz y te amo con toda mi alma, quisiera k hubiera otra forma de demostrarte mi amor k con un simple 'Te amo'. Quiero que contigo funcione, quiero formar mi futuro a tu lado, pq tu ya eres mi familia. Te amo muchas gracias por este increible año a tu lado ",
 
@@ -79,7 +89,7 @@ const sorpresas = {
 musica.volume = 0.25;
 
 
-// BLOQUEAR LAS CASILLAS HASTA SU FECHA CORRESPONDIENTE
+// CERRAR LAS CASILLAS SEGÚN LA FECHA ACTUAL
 function diaEstaDisponible(numeroDia) {
 
     const partesFecha = new Intl.DateTimeFormat("en-CA", {
@@ -89,9 +99,17 @@ function diaEstaDisponible(numeroDia) {
         day: "2-digit"
     }).formatToParts(new Date());
 
-    const anio = Number(partesFecha.find(parte => parte.type === "year").value);
-    const mes = Number(partesFecha.find(parte => parte.type === "month").value);
-    const diaDelMes = Number(partesFecha.find(parte => parte.type === "day").value);
+    const anio = Number(
+        partesFecha.find(parte => parte.type === "year").value
+    );
+
+    const mes = Number(
+        partesFecha.find(parte => parte.type === "month").value
+    );
+
+    const diaDelMes = Number(
+        partesFecha.find(parte => parte.type === "day").value
+    );
 
     const fechaActual = new Date(anio, mes - 1, diaDelMes);
     const fechaCasilla = new Date(anio, 11, numeroDia);
@@ -208,20 +226,44 @@ function controlarCorazon() {
             botonDescargarCupon.style.display = "inline-block";
         }
 
+        // CANCIÓN DEL DÍA 2
         if (diaActual === 2) {
             iniciarCancionEspecial(musicaDia2);
             return;
         }
 
+        // CANCIÓN DEL DÍA 5
         if (diaActual === 5) {
             iniciarCancionEspecial(musicaDia5);
             return;
         }
 
+        // DÍA 11: DIBUJO Y CANCIÓN
+        if (diaActual === 11) {
+            imagenDia11.style.display = "block";
+            botonDescargarDia11.style.display = "inline-block";
+            iniciarCancionEspecial(musicaDia11);
+            return;
+        }
+
+        // DÍA 13: IMAGEN DE SNOOPY
+        if (diaActual === 13) {
+            imagenDia13.style.display = "block";
+        }
+
+        // DÍA 14: FOTO Y CANCIÓN ESPECIAL
+        if (diaActual === 14) {
+            imagenDia14.style.display = "block";
+            iniciarCancionEspecial(musicaDia14);
+            return;
+        }
+
+        // DÍA 6: PLAYLIST
         if (diaActual === 6) {
             botonPlaylistDia6.style.display = "inline-block";
         }
 
+        // REPRODUCIR MÚSICA DE FONDO EN LOS DEMÁS DÍAS
         if (musica.paused) {
             musica.play()
                 .then(actualizarBotonMusicaFondo)
@@ -233,12 +275,17 @@ function controlarCorazon() {
         return;
     }
 
-    // CONTROL DE LAS CANCIONES ESPECIALES DE LOS DÍAS 2 Y 5
-    if (diaActual === 2 || diaActual === 5) {
+    // CONTROL DE LAS CANCIONES ESPECIALES
+    const cancionesEspeciales = {
+        2: musicaDia2,
+        5: musicaDia5,
+        11: musicaDia11,
+        14: musicaDia14
+    };
 
-        const cancionEspecial = diaActual === 2
-            ? musicaDia2
-            : musicaDia5;
+    const cancionEspecial = cancionesEspeciales[diaActual];
+
+    if (cancionEspecial) {
 
         if (!cancionEspecial.paused) {
 
@@ -314,10 +361,18 @@ dias.forEach((dia) => {
         contenidoSorpresa.classList.add("contenido-oculto");
         contenidoSorpresa.style.display = "";
 
-        // OCULTAR EL CUPÓN AL ABRIR CUALQUIER DÍA
+        // OCULTAR CUPÓN Y DESCARGA
         imagenCuponDia9.style.display = "none";
         textoCuponDia9.style.display = "none";
         botonDescargarCupon.style.display = "none";
+
+        // OCULTAR DIBUJO DEL DÍA 11
+        imagenDia11.style.display = "none";
+        botonDescargarDia11.style.display = "none";
+
+        // OCULTAR IMÁGENES DE LOS DÍAS 13 Y 14
+        imagenDia13.style.display = "none";
+        imagenDia14.style.display = "none";
 
         indicacionCorazon.style.display = "block";
         botonCorazonRevelar.style.display = "inline-block";
@@ -334,10 +389,10 @@ dias.forEach((dia) => {
 });
 
 
-// CUANDO TERMINA LA CANCIÓN DEL DÍA 2
-musicaDia2.addEventListener("ended", () => {
+// CUANDO TERMINA UNA CANCIÓN ESPECIAL
+function terminarCancionEspecial(cancion) {
 
-    if (cancionActual === musicaDia2) {
+    if (cancionActual === cancion) {
 
         cancionActual = null;
         actualizarCorazon();
@@ -350,25 +405,24 @@ musicaDia2.addEventListener("ended", () => {
 
         reanudarMusicaFondo = false;
     }
+}
+
+
+// FINALIZACIÓN DE CANCIONES ESPECIALES
+musicaDia2.addEventListener("ended", () => {
+    terminarCancionEspecial(musicaDia2);
 });
 
-
-// CUANDO TERMINA LA CANCIÓN DEL DÍA 5
 musicaDia5.addEventListener("ended", () => {
+    terminarCancionEspecial(musicaDia5);
+});
 
-    if (cancionActual === musicaDia5) {
+musicaDia11.addEventListener("ended", () => {
+    terminarCancionEspecial(musicaDia11);
+});
 
-        cancionActual = null;
-        actualizarCorazon();
-
-        if (reanudarMusicaFondo) {
-            musica.play()
-                .then(actualizarBotonMusicaFondo)
-                .catch(() => {});
-        }
-
-        reanudarMusicaFondo = false;
-    }
+musicaDia14.addEventListener("ended", () => {
+    terminarCancionEspecial(musicaDia14);
 });
 
 
