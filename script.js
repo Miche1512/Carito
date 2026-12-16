@@ -70,18 +70,23 @@ const sorpresas = {
 
     15: "HOLI MI VIDA HERMOSA estamos haciendo UN AÑO ahhh no sabes lo feliz k soy. Un año de ser novias, un año de poder llamarte mi amor y de tener la dicha de compartir contigo tantas cosas que la vdd jamás pensé que llegaría a significar tanto para mí. No sé exactamente cómo comenzar esta carta, porque siento que un año puede parecer poco cuando lo comparas con toda una vida, pero para mí ha sido suficiente para descubrir lo mucho que puedo amar a una persona, lo mucho que puede significar su presencia y lo bonito que es encontrar a alguien con quien deseas compartir tus días. A veces recuerdo cómo comenzó todo, como solo nos podiamos ver de lejos, como nuestras vidas fueron tomando caminos que de alguna manera terminaron acercándonos. Y aunque nuestra historia no comenzo de una manera más sencilla, hoy no quiero quedarme unicamente en como llegamos aqui, sino en todo lo que hemos decidido construir desde que somos nosotras y aoesar de que también hemos tenido momentos difíciles, días en los que la distancia pesa, momentos en los que hemos tenido que aprender a entendernos, a hablar, a escucharnos y a encontrar la manera de resolver las cosas juntas, también hemos tenido tantos momentos bonitos que quisiera poder guardarlos todos en un lugar donde nunca se pierdan. Gracias amor mio por permitirme amarte, gracias por cada abrazo, cada beso, cada risa, cada detalle y cada momento en el que me has permitido formar parte de tu vida, gracias por confiar en mi, por compartir tus dias conmigo y por hacerme sentir que este amor tambien puede convertirse en un hogar, gracias por todo amor mio. Quiero seguir siendo tu novia y en un futuro ser tu esposa, tambien quiero formar una familia, deseotanto eso contigo, nose como expresarme correctamente y como demostrarte lo mucho que te amo, pero espero que con todas mis palabras te des cuenta de todo el amor que siento por ti. Haci mismo quiero que sepas que estoy muy orgullosa de ti, estoy tan orgullosa de la mujer que eres. me creerias si te dijera que en este momento en el que estoy escribiendo esto estoy llorando? pues haci es estuve llorando, pq me haces tan feliz, Carol, Carolina realmente me haces muy feliz, nose como poder explicarte lo mucho k me haces feliz y te amo con toda mi alma, quisiera k hubiera otra forma de demostrarte mi amor k con un simple 'Te amo'. Quiero que contigo funcione, quiero formar mi futuro a tu lado, pq tu ya eres mi familia. Te amo muchas gracias por este increible año a tu lado ",
 
-    16: "Eres mi regalo favorito.",
-    17: "Quiero vivir muchísimas Navidades contigo.",
+    16: "Holi amor mioooo, ya tenemos un añito y un día jsjsjs. ¿Puedes creerlo? Un año juntas, amor. La verdad es que todavía me emociona mucho pensar en todo lo que hemos vivido y en que seguimos aquí, eligiéndonos y queriéndonos cada día más. Me hace muy feliz poder compartir mi vida contigo y saber que todavía nos quedan muchísimas cosas por vivir.\n\nY por cierto, cuando nos veamos vas a tener un regalito de mi parte, espero que te guste mucho porque lo preparé pensando en ti y con mucho cariño. No te voy a decir qué es porque ya lo descubrirás JAJAJA.\n\nNos vemos alratito cuando llegue a México, ya quiero verte, abrazarte y llenarte de besitos. Te amo muchísimo, mi niña bonita. ❤️",
 
-    18: "YA TENEMOS UN AÑO SIENDO NOVIAAAAS Te amo te amo te amo te amo te amo te mao te amo te amo te amo te amo te amooooooooo jsjsjs, bno hoy paso a recordarte algunas cositas que me gustan muchísimo de ti. Para empezar me gustan, me encantaaaan tus pecas, tus manos, tu sonrisa, tu manera de mirarme con esos hermosos ojos k tienes, la manera en que buscas cada momento para ponerme nerviosa, me encanta verte cuando estas emocionada por algo k te gusta, cuando me cuentas cosas y hasta cuando haces alguna tontería y terminas haciéndome reír, me encantan tu labios y lo suabes k son mientras me besas, realmente aveces me cuestiono pq me tienes k gustar tanto, despues recuerdo todo lo que haces por mi y todo el amor que me das y amo realmente amo estar enamorada de ti, me gusta abrazarte mientras dormimos y k tu me abraces, me siento tan segura en tus brazos, es tan comodo estar entre tus brazos k me quedo dormida completamente en un instante, me gusta mucho tu aroma y eso lo sabes perfectamente, me encanta la suavidad de tu piel, me encanta cuando me haces cosquillas aunque aveces ya no aguante, me gusta estar haci contigo y pasar mi tiempo a tu lado, gracias por todo amor mio, Te amo",
+    17: "Holi, mi amorrr. Oyeee, ¿te gustó el regalito que hice para ti? Fue algo muy pequeño, pero todo lo hice con mucho, mucho amor. Sé que quizás no fue la gran cosa, pero de verdad espero que te haya gustado, porque lo hice pensando en ti y en lo bonito que es poder darte aunque sea un detallito.\n\nNo sabes lo feliz que me hace poder estar contigo estos días. Me encanta tenerte cerquita, abrazarte, dormir contigo y sentirte calientita a mi lado. Son cositas que para mí significan muchísimo y que quisiera poder repetir todos los días.\n\nGracias por recibir mis detallitos y sobre todo por hacerme tan feliz. Te amo, cariño mío. ❤️",
 
-    19: "",
-    20: "",
+    18: "Holaaa, mi amor. ¿Sabes qué es algo que me gusta mucho de estar contigo? Que hasta las cosas más sencillas se vuelven especiales. Me gusta caminar contigo, comer contigo, molestarte, hacerte reír y hasta quedarnos sin hacer nada. Me gusta observarte cuando estás distraída y pensar lo bonita que eres.\n\nA veces quisiera detener un ratito el tiempo, especialmente cuando estamos juntas, porque siento que las horas pasan demasiado rápido. Quisiera tener más tiempo para abrazarte, acariciarte y llenarte de todo el amor que te tengo. Gracias por hacerme sentir tan feliz y por convertir momentos tan simples en recuerdos que quiero conservar siempre. Te amo muchísimo, cariño.",
+
+    19: "Mi niña, espero que estés disfrutando tanto estos días juntas como yo. No sabes lo mucho que me gusta tenerte cerquita, poder tomarte de la mano sin tener que pensar en cuándo será la próxima vez que lo hagamos, darte un beso cuando se me antoje y abrazarte cada que quiera.\n\nMe encanta sentir que contigo puedo ser yo, que puedo estar toda despeinada, hacer tonterías, reírme por cualquier cosa y aun así sentirme la persona más querida del mundo. Quiero que sepas que valoro muchísimo cada ratito que pasamos juntas, porque para mí no son cualquier momento, son de esas cositas que hacen que me enamore todavía más de ti. Ojalá nos queden muchísimos días así, amor mío. ❤️",
+
+    20: "Estoy algo triste porque ya estoy nuevamente lejos de ti después de que pasé casi 4 días a tu lado. La verdad no quería que se terminaran tan rápido, me acostumbré a tenerte cerquita, a dormir contigo, abrazarte y poder darte besitos cada que quisiera. Ahora voy a extrañar muchísimo todo eso.\n\nAdemás, sé que nos vamos a ver hasta el otro año, pero esta vez yo ya estaré en Querétaro. Aun así, sabes que yo haré lo posible por verte, amor mío. La distancia no va a impedir que yo vaya a verte, porque si algo tengo claro es que quiero seguir compartiendo mi tiempo contigo, aunque a veces tengamos que hacer un poquito más de esfuerzo para estar juntas.\n\nNo sabes lo mucho que te voy a extrañar, amor mío. Ya quiero que llegue el día en que pueda volver a abrazarte y no tener que despedirme de ti tan pronto. Te amo muchísimo, gracias por estos días tan bonitos. ❤️",
+
     21: "Gracias por cada abrazo, beso y sonrisa.",
+
     22: "",
+
     23: "Qué bonito es coincidir contigo en esta vida.",
 
-    24: "Y llegamos al último día de este pequeño calendario. Si estás leyendo esto significa k hemos llegado a Navidad y aunque me encantaría estar contigo, abrazarte, darte un beso y pasar este día a tu lado, esta vez nos toca vivirlo a la distancia. No quiero k esta carta sea solamente para decirte cuanto me duele no poder estar contigo, porque aunque si te extraño y desearia tenerte cerquita, tambien quiero k hoy recuerdes algo mucho más importante, no estas sola en este dia, pq mi amor por ti tambien este contigo me gustaria que pudieras imaginar k mientras lees esto estoy abrazándote por detrás, acomodando mi cabeza cerquita de ti y diciéndote lo mucho k te amo, que por un ratito olvides que hay kilómetros entre nosotras y sientas k estoy ahi acompañándote, sonriendo contigo y disfrutando de verte feliz. Esta Navidad es especial para mí porque es una de las tantas que quiero compartir contigo en el futuro. Quiero que algún día podamos pasar estas fechas juntas sin tener k despedirnos, sin contar los días para volver a vernos, sin que un abrazo tenga que esperar. Quiero k podamos decorar nuestro espacio, elegir qué vamos a cenar, hacer tonterías, tomarnos fotografías y crear nuestras propias tradiciones. Pero mientras ese momento llega, quiero que sepas que agradezco profundamente tenerte en mi vida. Que incluso a la distancia, eres una de las personas más importantes para mí. Que no necesito estar a tu lado físicamente para sentir todo lo k significas, aunque sí necesite tus abrazos en este momento y de vez en cuando porque, siendo sincera no hay nada k me guste más k tenerte entre mis brazos. Gracias por este año, por nuestro primer aniversario, por cada momento compartido y por todos los k todavía nos esperan. Espero k hoy tengas un día bonito, k sonrías mucho, que te sientas querida, k recibas abrazos y que nunca olvides que hay alguien que te ama profundamente y k tiene muchísimas ganas de compartir una vida contigo. Si pudiera pedir un regalo esta Navidad, pediría estar contigo. Pero si no puedo tenerlo hoy, entonces pediría que el tiempo nos permita cumplir todos esos sueños que hemos hablado, que podamos seguir creciendo juntas y k nunca nos falten motivos para elegirnos. Feliz Navidad, amorcito. Te mando el abrazo más grande que tengo, muchos besitos como puedas imaginar y todo mi amor, que hoy como todos los días, es tuyo. Te amo mi niña bonita. Feliz Navidad, y ojalá que la próxima podamos abrazarnos mientras nos decimos esto en persona."
+    24: "Y llegamos al último día de este pequeño calendario. Si estás leyendo esto significa k hemos llegado a Navidad y aunque me encantaría estar contigo, abrazarte, darte un beso y pasar este día a tu lado, esta vez nos toca vivirlo a la distancia. No quiero k esta carta sea solamente para decirte cuanto me duele no poder estar contigo, porque aunque si te extraño y desearia tenerte cerquita, tambien quiero k hoy recuerdes algo mucho más importante, no estas sola en este dia, pq mi amor por ti tambien este contigo me gustaria que pudieras imaginar k mientras lees esto estoy abrazándote por detrás, acomodando mi cabeza cerquita de ti y diciéndote lo mucho k te amo, que por un ratito olvides que hay kilómetros entre nosotras y sientas k estoy ahi acompañándote, sonriendo contigo y disfrutando de verte feliz. Esta Navidad es especial para mí porque es una de las tantas que quiero compartir contigo en el futuro. Quiero que algún día podamos pasar estas fechas juntas sin tener k despedirnos, sin contar los días para volver a vernos, sin que un abrazo tenga que esperar. Quiero k podamos decorar nuestro espacio, elegir qué vamos a cenar, hacer tonterías, tomarnos fotografías y crear nuestras propias tradiciones. Pero mientras ese momento llega, quiero que sepas que agradezco profundamente tenerte en mi vida. Que incluso a la distancia, eres una de las personas más importantes para mí. Que no necesito estar a tu lado físicamente para sentir todo lo k significas, aunque sí necesite tus abrazos en este momento y de vez en cuando porque, siendo sincera no hay nada k me guste más k tenerte entre mis brazos. Gracias por este año, por nuestro primer aniversario, por cada momento compartido y por todos los k todavía nos esperan. Espero que hoy tengas un día bonito, k sonrías mucho, que te sientas querida, k recibas abrazos y que nunca olvides que hay alguien que te ama profundamente y k tiene muchísimas ganas de compartir una vida contigo. Si pudiera pedir un regalo esta Navidad, pediría estar contigo. Pero si no puedo tenerlo hoy, entonces pediría que el tiempo nos permita cumplir todos esos sueños que hemos hablado, que podamos seguir creciendo juntas y k nunca nos falten motivos para elegirnos. Feliz Navidad, amorcito. Te mando el abrazo más grande que tengo, muchos besitos como puedas imaginar y todo mi amor, que hoy como todos los días, es tuyo. Te amo mi niña bonita. Feliz Navidad, y ojalá que la próxima podamos abrazarnos mientras nos decimos esto en persona."
 };
 
 
@@ -89,32 +94,11 @@ const sorpresas = {
 musica.volume = 0.25;
 
 
-// CERRAR LAS CASILLAS SEGÚN LA FECHA ACTUAL
+// SOLO SE PUEDE ABRIR LA CASILLA DEL DÍA CORRESPONDIENTE
 function diaEstaDisponible(numeroDia) {
+    const hoy = new Date();
 
-    const partesFecha = new Intl.DateTimeFormat("en-CA", {
-        timeZone: "America/Mexico_City",
-        year: "numeric",
-        month: "2-digit",
-        day: "2-digit"
-    }).formatToParts(new Date());
-
-    const anio = Number(
-        partesFecha.find(parte => parte.type === "year").value
-    );
-
-    const mes = Number(
-        partesFecha.find(parte => parte.type === "month").value
-    );
-
-    const diaDelMes = Number(
-        partesFecha.find(parte => parte.type === "day").value
-    );
-
-    const fechaActual = new Date(anio, mes - 1, diaDelMes);
-    const fechaCasilla = new Date(anio, 11, numeroDia);
-
-    return fechaActual >= fechaCasilla;
+    return hoy.getMonth() === 11 && hoy.getDate() === numeroDia;
 }
 
 
@@ -340,7 +324,7 @@ dias.forEach((dia) => {
 
         const numeroDia = Number(dia.dataset.day);
 
-        // COMPROBAR SI LA CASILLA YA ESTÁ DISPONIBLE
+        // COMPROBAR SI ES EL DÍA CORRESPONDIENTE
         if (!diaEstaDisponible(numeroDia)) {
             mensajeBloqueado.style.display = "flex";
             return;
