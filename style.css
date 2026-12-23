@@ -264,6 +264,84 @@ footer {
     box-shadow: 0 4px 12px #00000025;
 }
 
+/* GALERÍAS DE LOS DÍAS 23 Y 24 */
+.galeria-dia {
+    display: none;
+    width: 100%;
+    margin: 20px auto;
+}
+
+.galeria-titulo {
+    color: #35694D;
+    font-size: 19px;
+    margin: 10px 0 15px;
+}
+
+.galeria-contenedor {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+}
+
+.galeria-pista {
+    display: flex;
+    gap: 12px;
+    width: min(270px, 70%);
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    padding: 5px 2px 12px;
+}
+
+.galeria-pista::-webkit-scrollbar { display: none; }
+
+.galeria-foto {
+    flex: 0 0 100%;
+    margin: 0;
+    scroll-snap-align: center;
+}
+
+.galeria-foto img {
+    display: block;
+    width: 100%;
+    max-height: 330px;
+    object-fit: contain;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px #00000025;
+}
+
+.galeria-flecha {
+    flex: 0 0 36px;
+    width: 36px;
+    height: 36px;
+    border: none;
+    border-radius: 50%;
+    background-color: #35694D;
+    color: white;
+    font-size: 22px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.galeria-flecha:hover {
+    background-color: #C94040;
+    transform: scale(1.08);
+}
+
+#texto-dia23-dibujos,
+#texto-dia24-fotos {
+    display: none;
+    color: #493B32;
+    font-size: 16px;
+    line-height: 1.7;
+    white-space: pre-wrap;
+    overflow-wrap: break-word;
+    margin: 15px 0 20px;
+}
+
 /* NIEVE */
 body::before {
     content: "";
@@ -403,4 +481,8 @@ body::before {
     #imagen-dia14 {
         max-width: 100%;
     }
+
+    .galeria-pista { width: min(250px, 68%); }
+    .galeria-foto img { max-height: 280px; }
+    .galeria-flecha { flex-basis: 32px; width: 32px; height: 32px; }
 }
