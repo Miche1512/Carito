@@ -146,8 +146,9 @@ footer {
 /* CONTENIDO OCULTO */
 .contenido-oculto { display: none; }
 
-/* BOTÓN DE PLAYLIST */
-#boton-playlist-dia6 {
+/* BOTONES DE PLAYLIST */
+#boton-playlist-dia6,
+#boton-playlist-dia22 {
     background-color: #35694D;
     color: white;
     border: none;
@@ -162,7 +163,8 @@ footer {
     display: inline-block;
 }
 
-#boton-playlist-dia6:hover {
+#boton-playlist-dia6:hover,
+#boton-playlist-dia22:hover {
     background-color: #C94040;
     transform: scale(1.05);
 }

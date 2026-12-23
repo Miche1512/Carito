@@ -16,6 +16,7 @@ const musicaDia2 = document.getElementById("musica-dia2");
 const musicaDia5 = document.getElementById("musica-dia5");
 const musicaDia11 = document.getElementById("musica-dia11");
 const musicaDia14 = document.getElementById("musica-dia14");
+const musicaDia21 = document.getElementById("musica-dia21");
 
 const imagenDia11 = document.getElementById("imagen-dia11");
 const botonDescargarDia11 = document.getElementById("boton-descargar-dia11");
@@ -23,6 +24,7 @@ const imagenDia13 = document.getElementById("imagen-dia13");
 const imagenDia14 = document.getElementById("imagen-dia14");
 
 const botonPlaylistDia6 = document.getElementById("boton-playlist-dia6");
+const botonPlaylistDia22 = document.getElementById("boton-playlist-dia22");
 
 const imagenCuponDia9 = document.getElementById("imagen-cupon-dia9");
 const textoCuponDia9 = document.getElementById("texto-cupon-dia9");
@@ -42,7 +44,7 @@ const sorpresas = {
 
     1: "Holi cariño mio, ¡feliz inicio de mes corazón! prepare esto para ti para que cada dia que vayas abriendo cada mensaje sientas todo mi amor hacia a ti, esta carta va a ser un tipo SE QUE ESTAS DORMIDA PERO... pero quiero que sepas lo mucho k te amo y que en todo momento estas en mi mente amor mio, me encanta escucharte dormir, te escuchas tan linda para mi es una forma de sentirte cerca de mi, cada llamada que hacemos por las noches por alguna razon me ayuda a dormir, pq cuando no hacemos llamada no puedo dormir o se me dificulta dormirme luego, necesito saber que estas conmigo atravez de la llamada, pero meno jsjs prepare todo esto para ti, pq quiero que te sientas amada cada dia por mi, porque no todos los dias puedo estar contigo, haci que busque una forma de poder hacer especial este mes y encontre esto,empece a crear la pagina sabiendo k se me iba a dificultar un poco pero eso no va a ser obstaculo para poder hacer especial estos dias, creeme que ahorita k son las 12 de la noche ando peleandome para que esto salga a la perfeccion, quiero hacer de todos estos dias algo especial, amor mio quiero k te des cuenta k nadie te va a amar como yo lo hago, yo voy a esforzarme cada dia para poder demostrarte todo mi amor, pq no quiero k llegues a aburrirte de mi y puede k se escuche un poco obsesivo? (no recuerdo la palabra correcta jajaj) quiero k te des cuenta k ndie mas podra amarte tanto como yo lo hago, en fin cada casilla se abrira de acuerdo al dia haci k no puedes abrir todas de un jalón jaja te va a tocar abrir cada casilla durante los 24 dias, espero te guste cada pequeña cosa que prepare para ti, te amo cariño mio, nos vemos en el dia 2 ",
 
-    2: "Recuerdas la canción? es obvio k si jaja bno esta canción se me hizo algo especial para nosotras dos, se como empezo todo lo nuestro y de alguna u otra forma estuvo mal lo que hicimos, aun haci no me arrepiento pq todo eso me llevo a estar con el amor de mi vida osea tu, bno en ese momento eramos Secreto de Amor jsjs y... para ser sincera en esa epoca no me gustaba del todo estar escondiendonos pq yo queria k todos se enteraran de que estabamos juntas, para haci yo poder tenerte para mi sola y como ya sabes tambien en ese tiempo la vdd no me creia nd de lo k estaba pasando para mi era un sueño, mas bien sigue siendo un sueño, si yo pudiera contarle todo lo k pasamos a mi yo de ese momento, un momento antes de k me hablaras, no me creeria absolutamente nd, pq para mi eras alguien inalcanzable, alguien que jamas se iba a fijar en alguien como yo, tambien en ese entonces solo podia verte de lejos y te veias de una manera tan seria y ruda, pero una vez conociendote y pasar mis dias a tu lado me di cuenta k de seria y ruda no tienes nd, puede k si un poco pero conmigo no, eres absolutamnete lo contrario, eres una niña tan adorable y tan tierna, me encanto descubrir esa parte de ti, buenoo regresando al tema jaja esta cancion cada que la escucho siempre terminas en mi mente, tambien se vienen esos recuerdos de cuando estabas aun en la uni y aqui en xico, cuando te admiraba a lo lejos deseando poder besarte delante de todos, cuando cruzabamos miradas y yo con una pequeña mirada tuya me ponia nerviosa (aun me pones nerviosa) y pues nose esta canción me hace recordar muchas cosas pero todos esos pensamientos te pertenencen y me alegra tanto de que ya no seas mi Secreto de Amor. Nos vemos en el siguiente dia cariño, Te amo amor mio ",
+    2: "Recuerdas la canción? es obvio k si jaja bno esta canción se me hizo algo especial para nosotras dos, se como empezo todo lo nuestro y de alguna u otra forma estuvo mal lo que hicimos, aun haci no me arrepiento pq todo eso me llevo a estar con el amor de mi vida osea tu, bno en ese momento eramos Secreto de Amor jsjs y... para ser sincera en esa epoca no me gustaba del todo estar escondiendonos pq yo queria k todos se enteraran de que estabamos juntas, para haci yo poder tenerte para mi sola y como ya sabes tambien en ese tiempo la vdd no me creia nd de lo k estaba pasando para mi era un sueño, mas bien sigue siendo un sueño, si yo pudiera contarle todo lo k pasamos a mi yo de ese momento, un momento antes de k me hablaras, no me creeria absolutamente nd, pq para mi eras alguien inalcanzable, alguien que jamas se iba a fijar en alguien como yo, tambien en ese entonces solo podia verte de lejos y aqui en xico, cuando la admiraba a lo lejos deseando poder besarte delante de todos, cuando cruzabamos miradas y yo con una pequeña mirada tuya me ponia nerviosa (aun me pones nerviosa) y pues nose esta canción me hace recordar muchas cosas pero todos esos pensamientos te pertenencen y me alegra tanto de que ya no seas mi Secreto de Amor. Nos vemos en el siguiente dia cariño, Te amo amor mio ",
 
     3: "Si me preguntaran cuál es mi lugar favorito, diria rapidamente que eres tu porque mi lugar favorito es estar contigo me encata abrazarte, tomar tu mano, mirarte, me encanta mirarte es k realmente eres tan hermosa y estoy completamente enamorada de ti, me gusta sentir que por unos momentos no necesito preocuparme por nada más. Ojalá pudiera guardar esos momentos en pequeños frascos y abrirlos cada vez que te extraño, pero por ahora me conformo con recordarlos y con saber que todavía nos esperan muchísimos más, quiero seguir encontrando mi lugar en tus brazos y se que muy pronto tu y yo compartiremos todos nuestros dias juntas. Te amo corazón. Nos vemos mñn.",
 
@@ -80,13 +82,13 @@ const sorpresas = {
 
     20: "Estoy algo triste porque ya estoy nuevamente lejos de ti después de que pasé casi 4 días a tu lado. La verdad no quería que se terminaran tan rápido, me acostumbré a tenerte cerquita, a dormir contigo, abrazarte y poder darte besitos cada que quisiera. Ahora voy a extrañar muchísimo todo eso.\n\nAdemás, sé que nos vamos a ver hasta el otro año, pero esta vez yo ya estaré en Querétaro. Aun así, sabes que yo haré lo posible por verte, amor mío. La distancia no va a impedir que yo vaya a verte, porque si algo tengo claro es que quiero seguir compartiendo mi tiempo contigo, aunque a veces tengamos que hacer un poquito más de esfuerzo para estar juntas.\n\nNo sabes lo mucho que te voy a extrañar, amor mío. Ya quiero que llegue el día en que pueda volver a abrazarte y no tener que despedirme de ti tan pronto. Te amo muchísimo, gracias por estos días tan bonitos. ❤️",
 
-    21: "Gracias por cada abrazo, beso y sonrisa.",
+    21: "Holi, mi amor. ❤️\n\nNo sabes cuánto te extraño estos días, me haces tanta falta, cariño, que a veces quisiera que la distancia no existiera y simplemente poder estar contigo. Extraño muchísimo dormir a tu lado, acomodarme entre tus brazos y quedarme ahí toda la noche, sintiéndome cerquita de ti. Extraño tus besitos, tus abrazos, tus caricias y hasta esas pequeñas cositas que hacemos cuando estamos juntas. Si pudiera pedir algo ahorita, sería estar acostadita contigo, abrazándote y sin tener que preocuparme por cuándo nos volveremos a ver.\n\nTambién quería decirte que me la pasé súper bien contigo el día de la posada. Disfruté muchísimo ese ratito a tu lado, tambien me gusto el como lo hicimos esa noche, aunque estuvo mal pq fue en casa ajena jaja pero me gusto bastante hacerlo contigo luego emm llegamos a un punto en el que ni yo se como te quite toda emm la ropa... pero ahhh k bien te veias cariño mio, te veias tan hermosa y eso k estaba obscuro, jsjs mi cosita fue la pasiva todo un dia jaja, meno te amo mucho mi vida hermosa,gracias por ese fin de semana tan increible, Te amo ❤️",
 
-    22: "",
+    22: "Holi, mi amorrr. Esta vez quise prepararte algo diferente. Elegí ocho canciones que tienen un estilo que me gusta mucho y que, además, esconden algo muy especial: si juntas sus iniciales, forman tu nombre, CAROLINA. ¿Bonito, no? JAJAA.\n\nQuise elegirlas pensando en ti, porque me gusta encontrar pequeñas maneras de recordarte lo mucho que te quiero. Cada una tiene su propio encanto y ahora tienen algo más en común: todas llevan un pedacito de tu nombre.\n\nTe dejé estas canciones en nuestra playlist de Spotify porque son de esas que me recuerdan mucho a ti. Quería que estuvieran ahí para que puedas escucharlas cuando quieras y, quién sabe, quizá alguna también te haga pensar en mí. ❤️\n\nEspero que te gusten mucho, cariño. Quería que tu nombre estuviera presente de una manera diferente y que, cada vez que escuches estas canciones, recuerdes que las elegí especialmente para ti.\n\nTe amo muchísimo, mi Carolina bonita. ❤️",
 
     23: "Qué bonito es coincidir contigo en esta vida.",
 
-    24: "Y llegamos al último día de este pequeño calendario. Si estás leyendo esto significa k hemos llegado a Navidad y aunque me encantaría estar contigo, abrazarte, darte un beso y pasar este día a tu lado, esta vez nos toca vivirlo a la distancia. No quiero k esta carta sea solamente para decirte cuanto me duele no poder estar contigo, porque aunque si te extraño y desearia tenerte cerquita, tambien quiero k hoy recuerdes algo mucho más importante, no estas sola en este dia, pq mi amor por ti tambien este contigo me gustaria que pudieras imaginar k mientras lees esto estoy abrazándote por detrás, acomodando mi cabeza cerquita de ti y diciéndote lo mucho k te amo, que por un ratito olvides que hay kilómetros entre nosotras y sientas k estoy ahi acompañándote, sonriendo contigo y disfrutando de verte feliz. Esta Navidad es especial para mí porque es una de las tantas que quiero compartir contigo en el futuro. Quiero que algún día podamos pasar estas fechas juntas sin tener k despedirnos, sin contar los días para volver a vernos, sin que un abrazo tenga que esperar. Quiero k podamos decorar nuestro espacio, elegir qué vamos a cenar, hacer tonterías, tomarnos fotografías y crear nuestras propias tradiciones. Pero mientras ese momento llega, quiero que sepas que agradezco profundamente tenerte en mi vida. Que incluso a la distancia, eres una de las personas más importantes para mí. Que no necesito estar a tu lado físicamente para sentir todo lo k significas, aunque sí necesite tus abrazos en este momento y de vez en cuando porque, siendo sincera no hay nada k me guste más k tenerte entre mis brazos. Gracias por este año, por nuestro primer aniversario, por cada momento compartido y por todos los k todavía nos esperan. Espero que hoy tengas un día bonito, k sonrías mucho, que te sientas querida, k recibas abrazos y que nunca olvides que hay alguien que te ama profundamente y k tiene muchísimas ganas de compartir una vida contigo. Si pudiera pedir un regalo esta Navidad, pediría estar contigo. Pero si no puedo tenerlo hoy, entonces pediría que el tiempo nos permita cumplir todos esos sueños que hemos hablado, que podamos seguir creciendo juntas y k nunca nos falten motivos para elegirnos. Feliz Navidad, amorcito. Te mando el abrazo más grande que tengo, muchos besitos como puedas imaginar y todo mi amor, que hoy como todos los días, es tuyo. Te amo mi niña bonita. Feliz Navidad, y ojalá que la próxima podamos abrazarnos mientras nos decimos esto en persona."
+    24: "Y llegamos al último día de este pequeño calendario. Si estás leyendo esto significa k hemos llegado a Navidad y aunque me encantaría estar contigo, abrazarte, darte un beso y pasar este día a tu lado, esta vez nos toca vivirlo a la distancia. No quiero k esta carta sea solamente para decirte cuanto me duele no poder estar contigo, porque aunque si te extraño y desearia tenerte cerquita, tambien quiero k hoy recuerdes algo mucho más importante, no estas sola en este dia, pq mi amor por ti tambien este contigo me gustaria que pudieras imaginar k mientras lees esto estoy abrazándote por detrás, acomodando mi cabeza cerquita de ti y diciéndote lo mucho k te amo, que por un ratito olvides que hay kilómetros entre nosotras y sientas k estoy ahi acompañándote, sonriendo contigo y disfrutando de verte feliz. Esta Navidad es especial para mí porque es una de las tantas que quiero compartir contigo en el futuro. Quiero que algún día podamos pasar estas fechas juntas sin tener k despedirnos, sin contar los días para volver a vernos, sin que un abrazo tenga que esperar. Quiero k podamos decorar nuestro espacio, elegir qué vamos a cenar, hacer tonterías, tomarnos fotografías y crear nuestras propias tradiciones. Pero mientras ese momento llega, quiero que sepas que agradezco profundamente tenerte en mi vida. Que incluso a la distancia, eres una de las personas más importantes para mí. Que no necesito estar a tu lado físicamente para sentir todo lo k significas, aunque sí necesite tus abrazos en este momento y de vez en cuando porque, siendo sincera no hay nada k me guste más k tenerte entre mis brazos. Gracias por este año, por nuestro primer aniversario, por cada momento compartido y por todos los k todavía nos esperan. Espero k hoy tengas un día bonito, k sonrías mucho, que te sientas querida, k recibas abrazos y que nunca olvides que hay alguien que te ama profundamente y k tiene muchísimas ganas de compartir una vida contigo. Si pudiera pedir un regalo esta Navidad, pediría estar contigo. Pero si no puedo tenerlo hoy, entonces pediría que el tiempo nos permita cumplir todos esos sueños que hemos hablado, que podamos seguir creciendo juntas y k nunca nos falten motivos para elegirnos. Feliz Navidad, amorcito. Te mando el abrazo más grande que tengo, muchos besitos como puedas imaginar y todo mi amor, que hoy como todos los días, es tuyo. Te amo mi niña bonita. Feliz Navidad, y ojalá que la próxima podamos abrazarnos mientras nos decimos esto en persona."
 };
 
 
@@ -94,11 +96,14 @@ const sorpresas = {
 musica.volume = 0.25;
 
 
-// SOLO SE PUEDE ABRIR LA CASILLA DEL DÍA CORRESPONDIENTE
+// COMPROBAR SI LA CASILLA CORRESPONDE AL DÍA ACTUAL
 function diaEstaDisponible(numeroDia) {
-    const hoy = new Date();
+    const fechaActual = new Date();
+    const diaActual = fechaActual.getDate();
+    const mesActual = fechaActual.getMonth();
 
-    return hoy.getMonth() === 11 && hoy.getDate() === numeroDia;
+    // Diciembre es el mes número 11
+    return mesActual === 11 && numeroDia === diaActual;
 }
 
 
@@ -242,9 +247,20 @@ function controlarCorazon() {
             return;
         }
 
+        // DÍA 21: CARTA Y CANCIÓN "DISFRUTO"
+        if (diaActual === 21) {
+            iniciarCancionEspecial(musicaDia21);
+            return;
+        }
+
         // DÍA 6: PLAYLIST
         if (diaActual === 6) {
             botonPlaylistDia6.style.display = "inline-block";
+        }
+
+        // DÍA 22: PLAYLIST CON LAS CANCIONES DE CAROLINA
+        if (diaActual === 22) {
+            botonPlaylistDia22.style.display = "inline-block";
         }
 
         // REPRODUCIR MÚSICA DE FONDO EN LOS DEMÁS DÍAS
@@ -264,7 +280,8 @@ function controlarCorazon() {
         2: musicaDia2,
         5: musicaDia5,
         11: musicaDia11,
-        14: musicaDia14
+        14: musicaDia14,
+        21: musicaDia21
     };
 
     const cancionEspecial = cancionesEspeciales[diaActual];
@@ -324,7 +341,7 @@ dias.forEach((dia) => {
 
         const numeroDia = Number(dia.dataset.day);
 
-        // COMPROBAR SI ES EL DÍA CORRESPONDIENTE
+        // COMPROBAR SI ES EL DÍA CORRECTO
         if (!diaEstaDisponible(numeroDia)) {
             mensajeBloqueado.style.display = "flex";
             return;
@@ -363,7 +380,9 @@ dias.forEach((dia) => {
 
         botonCorazonRevelar.classList.remove("musica-activa");
 
+        // OCULTAR PLAYLISTS AL ABRIR CUALQUIER DÍA
         botonPlaylistDia6.style.display = "none";
+        botonPlaylistDia22.style.display = "none";
 
         actualizarBotonMusicaFondo();
 
@@ -393,6 +412,10 @@ function terminarCancionEspecial(cancion) {
 
 
 // FINALIZACIÓN DE CANCIONES ESPECIALES
+musicaDia21.addEventListener("ended", () => {
+    terminarCancionEspecial(musicaDia21);
+});
+
 musicaDia2.addEventListener("ended", () => {
     terminarCancionEspecial(musicaDia2);
 });
